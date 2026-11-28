@@ -1,18 +1,21 @@
 # Nombres y apellidos: Vania Adriana Egas Araujo
 # Código de matrícula: 2024200498D
 # Tema N.º 82 del temario: Apalancamiento operativo y financiero en la industria manufacturera peruana
-# Fecha de extracción: 2026-11-23
+# Fecha de extracción: 2026-11-28
 """
 Script 01 — Extracción por API (BCRPData, Banco Central de Reserva del Perú).
 
 Qué hace:
-  1. Descarga, mediante la API oficial de BCRPData, dos series mensuales:
+  1. Descarga, mediante la API oficial de BCRPData, tres series mensuales:
        - PN01764AM: PBI de la manufactura no primaria (índice 2007 = 100).
          En el script 03 se convierte en pbi_manuf_var (variación % interanual
          del promedio trimestral).
        - PN38705PM: Índice de Precios al Consumidor de Lima Metropolitana
          (índice dic. 2021 = 100; fuente primaria: INEI). En el script 03 sirve
          para deflactar el activo total en ln_activos.
+       - PN01207PM: tipo de cambio promedio del periodo, interbancario,
+         promedio (S/ por US$). En el script 03 sirve para convertir a soles
+         los montos de las emisoras que reportan en dólares.
   2. Valida cada respuesta (HTTP 200, JSON legible, nombre de la serie
      correcto y meses completos) antes de guardarla.
   3. Guarda cada respuesta TAL COMO LLEGA (bytes sin editar) en
@@ -21,11 +24,31 @@ Qué hace:
   4. Registra cada solicitud en log_ejecucion.txt (fecha y hora, URL, código
      HTTP, bytes y observaciones) y cada archivo guardado (observaciones, cobertura y SHA-256).
 
+Crudos existentes:
+  Si el crudo de una serie ya existe en datos_crudos/bcrp/, no se vuelve a
+  descargar: se registra en el log con su SHA-256 y queda intacto. Volver a
+  descargarlo podría cambiarlo (el BCRP revisa sus series, en especial el PBI)
+  y su SHA-256 dejaría de coincidir con el registrado en la descarga original.
+
+Fechas de extracción:
+  PN01764AM y PN38705PM se descargaron el 2026-11-23. PN01207PM se agregó y se
+  descargó el 2026-11-28, después de la descarga del script 02: las líneas
+  CRUDO del log registran estados financieros en dólares (Indeco, los 60
+  trimestres; Quimpac, desde 2015T4; ver incidencias_fuente.md). La línea 4 del
+  encabezado indica la fecha de la última extracción; el log registra la fecha
+  y hora de cada descarga.
+
 Ejecución (desde la raíz del proyecto):
     python codigo/01_extraccion_api.py
 
 BCRPData no requiere clave de API. Documentación oficial de la API:
 https://estadisticas.bcrp.gob.pe/estadisticas/series/ayuda/api
+
+Uso de inteligencia artificial:
+  Este script se escribió con apoyo de un asistente de IA (Claude, de
+  Anthropic) para redactar y revisar el código. La estudiante decidió las
+  series, los parámetros y las reglas, ejecutó el script y revisó sus
+  resultados.
 """
 
 import hashlib
@@ -84,10 +107,16 @@ SERIES = {
         "uso": "deflactor de ln_activos en el script 03",
         "texto_esperado": "índice de precios al consumidor (ipc)",
     },
+    # Agregada el 2026-11-28 por las emisoras que reportan en dólares (ver docstring).
+    "PN01207PM": {
+        "descripcion": "Tipo de cambio promedio del periodo, interbancario, promedio (S/ por US$), mensual",
+        "uso": "conversión a soles de los montos en dólares en el script 03",
+        "texto_esperado": "promedio del periodo",
+    },
 }
 
 # Identificación del proyecto ante el servidor y pausa entre solicitudes.
-# REEMPLAZAR por tu correo antes de ejecutar (el script se detiene si no).
+# Correo de contacto del proyecto (el script se detiene si falta).
 CORREO_CONTACTO = "e_2024200498D@uncp.edu.pe"
 USER_AGENT = (
     "ProyectoAcademico-FinanzasI-UNCP-Tema82/1.0 "
@@ -226,6 +255,14 @@ def descargar_serie(sesion, codigo, desde, hasta):
             "bytes": "", "observaciones": "", "primer_periodo": "",
             "ultimo_periodo": "", "archivo": "", "sha256": "", "estado": "fallido"}
 
+    # Crudo existente: no se vuelve a pedir, para que no cambie (ver docstring).
+    if ruta.exists():
+        fila.update({"fecha_hora": ahora(), "archivo": ruta.relative_to(RAIZ).as_posix(),
+                     "sha256": sha256(ruta), "estado": "existente"})
+        registrar(f"{codigo} | el crudo ya existe; no se vuelve a descargar | "
+                  f"{fila['archivo']} | SHA-256 {fila['sha256']}")
+        return fila
+
     for intento in range(1, MAX_INTENTOS + 1):
         fila["fecha_hora"] = ahora()
         try:
@@ -280,8 +317,8 @@ def verificar_encabezado():
     (2) código de matrícula, (3) tema y número del temario y (4) fecha de
     extracción exacta (AAAA-MM-DD). Si falta algo, se detiene antes de
     descargar. Si la fecha no es la de hoy, solo avisa en el log.
-    El dictamen de la Unidad I penalizó encabezados incompletos y fechas
-    aproximadas («septiembre de 2026»).
+    Un encabezado incompleto o una fecha aproximada («septiembre de 2026»)
+    es una mala práctica: la fecha debe ser exacta.
     """
     lineas = Path(__file__).read_text(encoding="utf-8").splitlines()[:4]
     reglas = [r"^# Nombres y apellidos: \S.+$",
@@ -322,18 +359,24 @@ def main():
     sesion.headers.update({"User-Agent": USER_AGENT, "Accept": "application/json"})
 
     filas = []
-    for i, codigo in enumerate(SERIES):
-        if i > 0:
-            time.sleep(PAUSA_SEG)  # pausa entre solicitudes
+    hubo_solicitud = False
+    for codigo in SERIES:
         registrar(f"Serie {codigo}: {SERIES[codigo]['descripcion']} → {SERIES[codigo]['uso']}")
+        existe = (CARPETA_CRUDOS / f"datos_crudos_{CODIGO_MATRICULA}_bcrp_{codigo}.json").exists()
+        if hubo_solicitud and not existe:
+            time.sleep(PAUSA_SEG)  # pausa entre solicitudes
         filas.append(descargar_serie(sesion, codigo, desde, hasta))
+        hubo_solicitud = hubo_solicitud or not existe
 
     fallidas = [f["codigo"] for f in filas if f["estado"] == "fallido"]
+    descargadas = sum(f["estado"] in ("ok", "ok_con_advertencias") for f in filas)
+    existentes = sum(f["estado"] == "existente" for f in filas)
     if fallidas:
         registrar(f"FIN con errores: no se descargaron {fallidas}")
         registrar("=" * 70)
         sys.exit(1)
-    registrar(f"FIN correcto: {len(filas)} series descargadas")
+    registrar(f"FIN correcto: series descargadas ahora: {descargadas} | "
+              f"series que ya existían (no se volvieron a descargar): {existentes}")
     registrar("=" * 70)
 
 
