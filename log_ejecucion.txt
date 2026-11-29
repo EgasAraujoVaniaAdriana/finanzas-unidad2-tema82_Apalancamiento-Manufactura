@@ -6182,3 +6182,335 @@
 2026-11-28 18:43:37 -0500 | 01_extraccion_api | PN01207PM | «Tipo de cambio - promedio del periodo (S/ por US$) - Interbancario - Promedio» | 180 observaciones (Ene.2011 a Dic.2025) | guardado en datos_crudos/bcrp/datos_crudos_2024200498D_bcrp_PN01207PM.json | SHA-256 3e60a9521ae5bda221a816ab3d3695f7f6742db0cd675b6a408726c539472105
 2026-11-28 18:43:37 -0500 | 01_extraccion_api | FIN correcto: series descargadas ahora: 1 | series que ya existían (no se volvieron a descargar): 2
 2026-11-28 18:43:37 -0500 | 01_extraccion_api | ======================================================================
+2026-11-28 21:21:45 -0500 | 03_limpieza_datos | ======================================================================
+2026-11-28 21:21:45 -0500 | 03_limpieza_datos | INICIO script 03 — limpieza de datos | etapa diagnostico
+2026-11-28 21:21:45 -0500 | 03_limpieza_datos | Python 3.13.18 | pandas 2.2.3 | beautifulsoup4 4.13.5
+2026-11-28 21:21:45 -0500 | 03_limpieza_datos | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-28 21:21:45 -0500 | 03_limpieza_datos | Crudos de la SMV: 1200 archivos | 20 emisoras
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | encabezado resultados | 300 archivos | CUENTA ; NOTA ; ESPECIFICO DEL DD DE ENERO AL DD DE MARZO DEL AAAA ; ESPECIFICO DEL DD DE ENERO AL DD DE MARZO DEL AAAA ; ACUMULADO DEL DD DE ENERO AL DD DE MARZO DEL AAAA ; ACUMULADO DEL DD DE ENERO AL DD DE MARZO DEL AAAA
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | encabezado resultados | 300 archivos | CUENTA ; NOTA ; ESPECIFICO DEL DD DE ABRIL AL DD DE JUNIO DEL AAAA ; ESPECIFICO DEL DD DE ABRIL AL DD DE JUNIO DEL AAAA ; ACUMULADO DEL DD DE ENERO AL DD DE JUNIO DEL AAAA ; ACUMULADO DEL DD DE ENERO AL DD DE JUNIO DEL AAAA
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | encabezado resultados | 300 archivos | CUENTA ; NOTA ; ESPECIFICO DEL DD DE JULIO AL DD DE SEPTIEMBRE DEL AAAA ; ESPECIFICO DEL DD DE JULIO AL DD DE SEPTIEMBRE DEL AAAA ; ACUMULADO DEL DD DE ENERO AL DD DE SEPTIEMBRE DEL AAAA ; ACUMULADO DEL DD DE ENERO AL DD DE SEPTIEMBRE DEL AAAA
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | encabezado resultados | 300 archivos | CUENTA ; NOTA ; ESPECIFICO DEL DD DE OCTUBRE AL DD DE DICIEMBRE DEL AAAA ; ESPECIFICO DEL DD DE OCTUBRE AL DD DE DICIEMBRE DEL AAAA ; ACUMULADO DEL DD DE ENERO AL DD DE DICIEMBRE DEL AAAA ; ACUMULADO DEL DD DE ENERO AL DD DE DICIEMBRE DEL AAAA
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | encabezado balance | 300 archivos | CUENTA ; NOTA ; DD DEL MARZO DEL AAAA ; DD DE DICIEMBRE DEL AAAA
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | encabezado balance | 300 archivos | CUENTA ; NOTA ; DD DE JUNIO DEL AAAA ; DD DE DICIEMBRE DEL AAAA
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | encabezado balance | 300 archivos | CUENTA ; NOTA ; DD DE SETIEMBRE DEL AAAA ; DD DE DICIEMBRE DEL AAAA
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | encabezado balance | 300 archivos | CUENTA ; NOTA ; DD DE DICIEMBRE DEL AAAA ; DD DE DICIEMBRE DEL AAAA
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | columnas | los 1200 estados tienen en la 3.ª columna el periodo del reporte
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | ingresos | INGRESOS DE ACTIVIDADES ORDINARIAS | 1200 archivos | 2011-2025
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | costo_ventas | COSTO DE VENTAS | 1200 archivos | 2011-2025
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | ganancia_bruta | GANANCIA (PERDIDA) BRUTA | 1200 archivos | 2011-2025
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | utilidad_operativa | GANANCIA (PERDIDA) OPERATIVA | 880 archivos | 2011-2025
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | utilidad_operativa | GANANCIA (PERDIDA) POR ACTIVIDADES DE OPERACION | 320 archivos | 2013-2016
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | gasto_financiero | GASTOS FINANCIEROS | 1200 archivos | 2011-2025
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | utilidad_neta | GANANCIA (PERDIDA) NETA DEL EJERCICIO | 1200 archivos | 2011-2025
+2026-11-28 21:23:50 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | activo_total | TOTAL DE ACTIVOS | 1200 archivos | 2011-2025
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | ppe_neto | PROPIEDADES, PLANTA Y EQUIPO | 720 archivos | 2017-2025
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | ppe_neto | PROPIEDADES, PLANTA Y EQUIPO (NETO) | 480 archivos | 2011-2016
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | otros_pas_fin_corr | OTROS PASIVOS FINANCIEROS | 1200 archivos | 2011-2025
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | otros_pas_fin_nocorr | OTROS PASIVOS FINANCIEROS | 1200 archivos | 2011-2025
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | ingresos | negativo: 0 | cero: 176 | vacío: 0 | positivo: 1024 | fila no encontrada: 0
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | casos | ingresos | cero | 176 | ['101 2011T1', '101 2011T2', '101 2011T3', '101 2011T4', '101 2012T1', '101 2012T2', '101 2012T3', '101 2012T4', '102 2011T1', '102 2011T2', '102 2011T3', '102 2011T4', '102 2012T1', '102 2012T2', '102 2012T3', '102 2012T4', '108 2011T1', '108 2011T2', '108 2011T3', '108 2011T4'] …
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | costo_ventas | negativo: 1168 | cero: 32 | vacío: 0 | positivo: 0 | fila no encontrada: 0
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | casos | costo_ventas | cero | 32 | ['45 2022T1', '45 2022T2', '45 2022T3', '45 2022T4', '45 2023T1', '45 2023T2', '45 2023T3', '45 2023T4', '45 2024T1', '45 2024T2', '45 2024T3', '45 2024T4', '45 2025T1', '45 2025T2', '45 2025T3', '45 2025T4', '57255 2022T1', '57255 2022T2', '57255 2022T3', '57255 2022T4'] …
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | ganancia_bruta | negativo: 20 | cero: 16 | vacío: 0 | positivo: 1164 | fila no encontrada: 0
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | casos | ganancia_bruta | cero | 16 | ['57255 2022T1', '57255 2022T2', '57255 2022T3', '57255 2022T4', '57255 2023T1', '57255 2023T2', '57255 2023T3', '57255 2023T4', '57255 2024T1', '57255 2024T2', '57255 2024T3', '57255 2024T4', '57255 2025T1', '57255 2025T2', '57255 2025T3', '57255 2025T4']
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | utilidad_operativa | negativo: 125 | cero: 0 | vacío: 0 | positivo: 1075 | fila no encontrada: 0
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | gasto_financiero | negativo: 1175 | cero: 18 | vacío: 0 | positivo: 7 | fila no encontrada: 0
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | casos | gasto_financiero | positivo | 7 | ['101 2012T4', '101 2013T3', '102 2013T2', '108 2012T2', '49 2013T2', '49 2022T3', '75981 2022T2']
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | casos | gasto_financiero | cero | 18 | ['119 2024T4', '162 2025T1', '162 2025T2', '162 2025T3', '162 2025T4', '330 2011T4', '57255 2023T1', '57255 2023T2', '57255 2023T3', '57255 2023T4', '57255 2024T1', '57255 2024T2', '57255 2024T3', '57255 2024T4', '57255 2025T1', '57255 2025T2', '57255 2025T3', '57255 2025T4']
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | utilidad_neta | negativo: 158 | cero: 0 | vacío: 0 | positivo: 1042 | fila no encontrada: 0
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | activo_total | negativo: 0 | cero: 0 | vacío: 0 | positivo: 1200 | fila no encontrada: 0
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | ppe_neto | negativo: 0 | cero: 3 | vacío: 0 | positivo: 1197 | fila no encontrada: 0
+2026-11-28 21:23:51 -0500 | 03_limpieza_datos | DIAGNOSTICO | casos | ppe_neto | cero | 3 | ['112860 2014T3', '43173 2012T1', '43173 2012T2']
+2026-11-28 21:23:52 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | otros_pas_fin_corr | negativo: 0 | cero: 137 | vacío: 0 | positivo: 1063 | fila no encontrada: 0
+2026-11-28 21:23:52 -0500 | 03_limpieza_datos | DIAGNOSTICO | casos | otros_pas_fin_corr | cero | 137 | ['102 2012T4', '102 2017T3', '102 2017T4', '102 2018T1', '102 2018T2', '102 2018T3', '102 2018T4', '102 2019T1', '102 2019T2', '102 2019T3', '102 2019T4', '102 2020T1', '102 2020T2', '102 2020T3', '102 2020T4', '102 2021T1', '102 2021T2', '102 2021T3', '102 2021T4', '102 2022T1'] …
+2026-11-28 21:23:52 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | otros_pas_fin_nocorr | negativo: 0 | cero: 296 | vacío: 0 | positivo: 904 | fila no encontrada: 0
+2026-11-28 21:23:52 -0500 | 03_limpieza_datos | DIAGNOSTICO | casos | otros_pas_fin_nocorr | cero | 296 | ['102 2013T1', '102 2013T2', '102 2013T3', '102 2013T4', '102 2014T1', '102 2014T2', '102 2014T3', '102 2014T4', '102 2017T3', '102 2017T4', '102 2018T1', '102 2018T2', '102 2018T3', '102 2018T4', '102 2019T1', '102 2019T2', '102 2019T3', '102 2019T4', '102 2020T1', '102 2020T2'] …
+2026-11-28 21:23:52 -0500 | 03_limpieza_datos | DIAGNOSTICO | utilidad neta | archivos con cada línea: {'continuadas': 1200, 'discontinuadas': 1200, 'del ejercicio': 1200} | trimestres con operaciones discontinuadas distintas de 0: 40 ['102 2018T4', '108 2021T1', '117 2013T1', '117 2013T2', '117 2013T3', '33862 2016T2', '33862 2016T3', '33862 2016T4', '47 2015T4', '47 2016T1', '47 2017T1', '47 2017T2', '47 2017T3', '73 2011T1', '73 2011T2', '73 2011T3', '73 2011T4', '73 2012T1', '73 2012T2', '73 2012T3'] …
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | arrendamientos | líneas propias en el balance: ninguna (estarían dentro de Otros Pasivos Financieros y de la PPE)
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 45 | peso mediano en el activo: 40.2 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 47 | peso mediano en el activo: 22.5 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 49 | peso mediano en el activo: 20.1 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 73 | peso mediano en el activo: 51.2 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 101 | peso mediano en el activo: 0.6 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 102 | peso mediano en el activo: 0.0 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 108 | peso mediano en el activo: 21.5 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 117 | peso mediano en el activo: 3.4 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 119 | peso mediano en el activo: 0.0 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 162 | peso mediano en el activo: 0.0 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 198 | peso mediano en el activo: 1.0 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 330 | peso mediano en el activo: 1.9 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 30011 | peso mediano en el activo: 6.7 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 33862 | peso mediano en el activo: 44.9 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 43173 | peso mediano en el activo: 6.4 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 57255 | peso mediano en el activo: 0.0 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 74470 | peso mediano en el activo: 14.6 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 75981 | peso mediano en el activo: 0.0 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 84522 | peso mediano en el activo: 0.0 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 112860 | peso mediano en el activo: 0.0 % | línea de resultados: {'después de la operativa': 60}
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | cuadre ganancia bruta | cuadran 1040 | no cuadran 160 ['101 2011T1 (dif. -21,702)', '101 2011T2 (dif. -25,099)', '101 2011T3 (dif. -25,018)', '101 2011T4 (dif. -19,714)', '101 2012T1 (dif. -21,758)', '101 2012T2 (dif. -24,644)', '101 2012T3 (dif. -23,546)', '101 2012T4 (dif. -24,717)', '102 2011T1 (dif. -37,770)', '102 2011T2 (dif. -37,275)', '102 2011T3 (dif. -40,514)', '102 2011T4 (dif. -43,397)', '102 2012T1 (dif. -53,026)', '102 2012T2 (dif. -43,593)', '102 2012T3 (dif. -51,384)', '102 2012T4 (dif. -55,621)', '108 2011T1 (dif. -20,398)', '108 2011T2 (dif. -20,044)', '108 2011T3 (dif. -19,437)', '108 2011T4 (dif. -19,631)'] …
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | moneda | 330 | PEN 0 | USD 60 | 2011T1 a 2025T4
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | moneda | 30011 | PEN 19 | USD 41 | 2015T4 a 2025T4
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | moneda | emisoras solo en soles: 18 | UNIDAD_CORREGIDA: ['73 2025T4 (comparativo 8,981,886 = cierre en soles de 2024T4)']
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | BCRP PN01764AM | «Producto bruto interno y demanda interna (índice 2007 = 100) - Manufactura - Manufactura no Primaria» | 180 meses | SHA-256 88963e1dd76bcb8141d215a11feb787267b593f60c71eaee2d9cf513cbccc10d
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | BCRP PN38705PM | «Índice de precios Lima Metropolitana (índice Dic.2021 = 100) - Índice de Precios al Consumidor (IPC)» | 180 meses | SHA-256 f2489efd593ae44b4438be806744159c477c9f8226e2de982a68a84e0484a793
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | BCRP PN01207PM | «Tipo de cambio - promedio del periodo (S/ por US$) - Interbancario - Promedio» | 180 meses | SHA-256 3e60a9521ae5bda221a816ab3d3695f7f6742db0cd675b6a408726c539472105
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | DIAGNOSTICO | BCRP | las tres series tienen los 60 trimestres de 2011T1-2025T4
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | FIN correcto | etapa diagnostico
+2026-11-28 21:23:53 -0500 | 03_limpieza_datos | ======================================================================
+2026-11-29 00:07:29 -0500 | 03_limpieza_datos | ======================================================================
+2026-11-29 00:07:29 -0500 | 03_limpieza_datos | INICIO script 03 — limpieza de datos | etapa diagnostico
+2026-11-29 00:07:29 -0500 | 03_limpieza_datos | Python 3.13.18 | pandas 2.2.3 | beautifulsoup4 4.13.5
+2026-11-29 00:07:29 -0500 | 03_limpieza_datos | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-29 00:07:29 -0500 | 03_limpieza_datos | Crudos de la SMV: 1200 archivos | 20 emisoras
+2026-11-29 00:09:35 -0500 | 03_limpieza_datos | DIAGNOSTICO | encabezado resultados | 300 archivos | CUENTA ; NOTA ; ESPECIFICO DEL DD DE ENERO AL DD DE MARZO DEL AAAA ; ESPECIFICO DEL DD DE ENERO AL DD DE MARZO DEL AAAA ; ACUMULADO DEL DD DE ENERO AL DD DE MARZO DEL AAAA ; ACUMULADO DEL DD DE ENERO AL DD DE MARZO DEL AAAA
+2026-11-29 00:09:35 -0500 | 03_limpieza_datos | DIAGNOSTICO | encabezado resultados | 300 archivos | CUENTA ; NOTA ; ESPECIFICO DEL DD DE ABRIL AL DD DE JUNIO DEL AAAA ; ESPECIFICO DEL DD DE ABRIL AL DD DE JUNIO DEL AAAA ; ACUMULADO DEL DD DE ENERO AL DD DE JUNIO DEL AAAA ; ACUMULADO DEL DD DE ENERO AL DD DE JUNIO DEL AAAA
+2026-11-29 00:09:35 -0500 | 03_limpieza_datos | DIAGNOSTICO | encabezado resultados | 300 archivos | CUENTA ; NOTA ; ESPECIFICO DEL DD DE JULIO AL DD DE SEPTIEMBRE DEL AAAA ; ESPECIFICO DEL DD DE JULIO AL DD DE SEPTIEMBRE DEL AAAA ; ACUMULADO DEL DD DE ENERO AL DD DE SEPTIEMBRE DEL AAAA ; ACUMULADO DEL DD DE ENERO AL DD DE SEPTIEMBRE DEL AAAA
+2026-11-29 00:09:35 -0500 | 03_limpieza_datos | DIAGNOSTICO | encabezado resultados | 300 archivos | CUENTA ; NOTA ; ESPECIFICO DEL DD DE OCTUBRE AL DD DE DICIEMBRE DEL AAAA ; ESPECIFICO DEL DD DE OCTUBRE AL DD DE DICIEMBRE DEL AAAA ; ACUMULADO DEL DD DE ENERO AL DD DE DICIEMBRE DEL AAAA ; ACUMULADO DEL DD DE ENERO AL DD DE DICIEMBRE DEL AAAA
+2026-11-29 00:09:35 -0500 | 03_limpieza_datos | DIAGNOSTICO | encabezado balance | 300 archivos | CUENTA ; NOTA ; DD DEL MARZO DEL AAAA ; DD DE DICIEMBRE DEL AAAA
+2026-11-29 00:09:35 -0500 | 03_limpieza_datos | DIAGNOSTICO | encabezado balance | 300 archivos | CUENTA ; NOTA ; DD DE JUNIO DEL AAAA ; DD DE DICIEMBRE DEL AAAA
+2026-11-29 00:09:35 -0500 | 03_limpieza_datos | DIAGNOSTICO | encabezado balance | 300 archivos | CUENTA ; NOTA ; DD DE SETIEMBRE DEL AAAA ; DD DE DICIEMBRE DEL AAAA
+2026-11-29 00:09:35 -0500 | 03_limpieza_datos | DIAGNOSTICO | encabezado balance | 300 archivos | CUENTA ; NOTA ; DD DE DICIEMBRE DEL AAAA ; DD DE DICIEMBRE DEL AAAA
+2026-11-29 00:09:35 -0500 | 03_limpieza_datos | DIAGNOSTICO | columnas | los 1200 estados tienen en la 3.ª columna el periodo del reporte
+2026-11-29 00:09:35 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | ingresos | INGRESOS DE ACTIVIDADES ORDINARIAS | 1040 archivos | 2013-2025
+2026-11-29 00:09:35 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | ingresos | TOTAL DE INGRESOS DE ACTIVIDADES ORDINARIAS | 160 archivos | 2011-2012
+2026-11-29 00:09:35 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | costo_ventas | COSTO DE VENTAS | 1200 archivos | 2011-2025
+2026-11-29 00:09:35 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | ganancia_bruta | GANANCIA (PERDIDA) BRUTA | 1200 archivos | 2011-2025
+2026-11-29 00:09:35 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | utilidad_operativa | GANANCIA (PERDIDA) OPERATIVA | 880 archivos | 2011-2025
+2026-11-29 00:09:35 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | utilidad_operativa | GANANCIA (PERDIDA) POR ACTIVIDADES DE OPERACION | 320 archivos | 2013-2016
+2026-11-29 00:09:36 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | gasto_financiero | GASTOS FINANCIEROS | 1200 archivos | 2011-2025
+2026-11-29 00:09:36 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | utilidad_neta | GANANCIA (PERDIDA) NETA DEL EJERCICIO | 1200 archivos | 2011-2025
+2026-11-29 00:09:36 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | activo_total | TOTAL DE ACTIVOS | 1200 archivos | 2011-2025
+2026-11-29 00:09:36 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | ppe_neto | PROPIEDADES, PLANTA Y EQUIPO | 720 archivos | 2017-2025
+2026-11-29 00:09:36 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | ppe_neto | PROPIEDADES, PLANTA Y EQUIPO (NETO) | 480 archivos | 2011-2016
+2026-11-29 00:09:36 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | otros_pas_fin_corr | OTROS PASIVOS FINANCIEROS | 1200 archivos | 2011-2025
+2026-11-29 00:09:36 -0500 | 03_limpieza_datos | DIAGNOSTICO | título | otros_pas_fin_nocorr | OTROS PASIVOS FINANCIEROS | 1200 archivos | 2011-2025
+2026-11-29 00:09:37 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | ingresos | negativo: 0 | cero: 16 | vacío: 0 | positivo: 1184 | fila no encontrada: 0
+2026-11-29 00:09:37 -0500 | 03_limpieza_datos | DIAGNOSTICO | casos | ingresos | cero | 16 | ['57255 2022T1', '57255 2022T2', '57255 2022T3', '57255 2022T4', '57255 2023T1', '57255 2023T2', '57255 2023T3', '57255 2023T4', '57255 2024T1', '57255 2024T2', '57255 2024T3', '57255 2024T4', '57255 2025T1', '57255 2025T2', '57255 2025T3', '57255 2025T4']
+2026-11-29 00:09:37 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | costo_ventas | negativo: 1168 | cero: 32 | vacío: 0 | positivo: 0 | fila no encontrada: 0
+2026-11-29 00:09:37 -0500 | 03_limpieza_datos | DIAGNOSTICO | casos | costo_ventas | cero | 32 | ['45 2022T1', '45 2022T2', '45 2022T3', '45 2022T4', '45 2023T1', '45 2023T2', '45 2023T3', '45 2023T4', '45 2024T1', '45 2024T2', '45 2024T3', '45 2024T4', '45 2025T1', '45 2025T2', '45 2025T3', '45 2025T4', '57255 2022T1', '57255 2022T2', '57255 2022T3', '57255 2022T4'] …
+2026-11-29 00:09:37 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | ganancia_bruta | negativo: 20 | cero: 16 | vacío: 0 | positivo: 1164 | fila no encontrada: 0
+2026-11-29 00:09:37 -0500 | 03_limpieza_datos | DIAGNOSTICO | casos | ganancia_bruta | cero | 16 | ['57255 2022T1', '57255 2022T2', '57255 2022T3', '57255 2022T4', '57255 2023T1', '57255 2023T2', '57255 2023T3', '57255 2023T4', '57255 2024T1', '57255 2024T2', '57255 2024T3', '57255 2024T4', '57255 2025T1', '57255 2025T2', '57255 2025T3', '57255 2025T4']
+2026-11-29 00:09:37 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | utilidad_operativa | negativo: 125 | cero: 0 | vacío: 0 | positivo: 1075 | fila no encontrada: 0
+2026-11-29 00:09:37 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | gasto_financiero | negativo: 1175 | cero: 18 | vacío: 0 | positivo: 7 | fila no encontrada: 0
+2026-11-29 00:09:37 -0500 | 03_limpieza_datos | DIAGNOSTICO | casos | gasto_financiero | positivo | 7 | ['101 2012T4', '101 2013T3', '102 2013T2', '108 2012T2', '49 2013T2', '49 2022T3', '75981 2022T2']
+2026-11-29 00:09:37 -0500 | 03_limpieza_datos | DIAGNOSTICO | casos | gasto_financiero | cero | 18 | ['119 2024T4', '162 2025T1', '162 2025T2', '162 2025T3', '162 2025T4', '330 2011T4', '57255 2023T1', '57255 2023T2', '57255 2023T3', '57255 2023T4', '57255 2024T1', '57255 2024T2', '57255 2024T3', '57255 2024T4', '57255 2025T1', '57255 2025T2', '57255 2025T3', '57255 2025T4']
+2026-11-29 00:09:37 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | utilidad_neta | negativo: 158 | cero: 0 | vacío: 0 | positivo: 1042 | fila no encontrada: 0
+2026-11-29 00:09:37 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | activo_total | negativo: 0 | cero: 0 | vacío: 0 | positivo: 1200 | fila no encontrada: 0
+2026-11-29 00:09:37 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | ppe_neto | negativo: 0 | cero: 3 | vacío: 0 | positivo: 1197 | fila no encontrada: 0
+2026-11-29 00:09:37 -0500 | 03_limpieza_datos | DIAGNOSTICO | casos | ppe_neto | cero | 3 | ['112860 2014T3', '43173 2012T1', '43173 2012T2']
+2026-11-29 00:09:37 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | otros_pas_fin_corr | negativo: 0 | cero: 137 | vacío: 0 | positivo: 1063 | fila no encontrada: 0
+2026-11-29 00:09:37 -0500 | 03_limpieza_datos | DIAGNOSTICO | casos | otros_pas_fin_corr | cero | 137 | ['102 2012T4', '102 2017T3', '102 2017T4', '102 2018T1', '102 2018T2', '102 2018T3', '102 2018T4', '102 2019T1', '102 2019T2', '102 2019T3', '102 2019T4', '102 2020T1', '102 2020T2', '102 2020T3', '102 2020T4', '102 2021T1', '102 2021T2', '102 2021T3', '102 2021T4', '102 2022T1'] …
+2026-11-29 00:09:38 -0500 | 03_limpieza_datos | DIAGNOSTICO | valores | otros_pas_fin_nocorr | negativo: 0 | cero: 296 | vacío: 0 | positivo: 904 | fila no encontrada: 0
+2026-11-29 00:09:38 -0500 | 03_limpieza_datos | DIAGNOSTICO | casos | otros_pas_fin_nocorr | cero | 296 | ['102 2013T1', '102 2013T2', '102 2013T3', '102 2013T4', '102 2014T1', '102 2014T2', '102 2014T3', '102 2014T4', '102 2017T3', '102 2017T4', '102 2018T1', '102 2018T2', '102 2018T3', '102 2018T4', '102 2019T1', '102 2019T2', '102 2019T3', '102 2019T4', '102 2020T1', '102 2020T2'] …
+2026-11-29 00:09:38 -0500 | 03_limpieza_datos | DIAGNOSTICO | utilidad neta | archivos con cada línea: {'continuadas': 1200, 'discontinuadas': 1200, 'del ejercicio': 1200} | trimestres con operaciones discontinuadas distintas de 0: 40 ['102 2018T4', '108 2021T1', '117 2013T1', '117 2013T2', '117 2013T3', '33862 2016T2', '33862 2016T3', '33862 2016T4', '47 2015T4', '47 2016T1', '47 2017T1', '47 2017T2', '47 2017T3', '73 2011T1', '73 2011T2', '73 2011T3', '73 2011T4', '73 2012T1', '73 2012T2', '73 2012T3'] …
+2026-11-29 00:09:38 -0500 | 03_limpieza_datos | DIAGNOSTICO | arrendamientos | líneas propias en el balance: ninguna (estarían dentro de Otros Pasivos Financieros y de la PPE)
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 45 | peso mediano en el activo: 40.2 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 47 | peso mediano en el activo: 22.5 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 49 | peso mediano en el activo: 20.1 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 73 | peso mediano en el activo: 51.2 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 101 | peso mediano en el activo: 0.6 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 102 | peso mediano en el activo: 0.0 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 108 | peso mediano en el activo: 21.5 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 117 | peso mediano en el activo: 3.4 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 119 | peso mediano en el activo: 0.0 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 162 | peso mediano en el activo: 0.0 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 198 | peso mediano en el activo: 1.0 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 330 | peso mediano en el activo: 1.9 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 30011 | peso mediano en el activo: 6.7 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 33862 | peso mediano en el activo: 44.9 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 43173 | peso mediano en el activo: 6.4 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 57255 | peso mediano en el activo: 0.0 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 74470 | peso mediano en el activo: 14.6 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 75981 | peso mediano en el activo: 0.0 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 84522 | peso mediano en el activo: 0.0 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | subsidiarias | 112860 | peso mediano en el activo: 0.0 % | línea de resultados: {'después de la operativa': 60}
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | cuadre ganancia bruta | cuadran 1200 | no cuadran 0 []
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | moneda | 330 | PEN 0 | USD 60 | 2011T1 a 2025T4
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | moneda | 30011 | PEN 19 | USD 41 | 2015T4 a 2025T4
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | moneda | emisoras solo en soles: 18 | UNIDAD_CORREGIDA: ['73 2025T4 (comparativo 8,981,886 = cierre en soles de 2024T4)']
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | BCRP PN01764AM | «Producto bruto interno y demanda interna (índice 2007 = 100) - Manufactura - Manufactura no Primaria» | 180 meses | SHA-256 88963e1dd76bcb8141d215a11feb787267b593f60c71eaee2d9cf513cbccc10d
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | BCRP PN38705PM | «Índice de precios Lima Metropolitana (índice Dic.2021 = 100) - Índice de Precios al Consumidor (IPC)» | 180 meses | SHA-256 f2489efd593ae44b4438be806744159c477c9f8226e2de982a68a84e0484a793
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | BCRP PN01207PM | «Tipo de cambio - promedio del periodo (S/ por US$) - Interbancario - Promedio» | 180 meses | SHA-256 3e60a9521ae5bda221a816ab3d3695f7f6742db0cd675b6a408726c539472105
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | DIAGNOSTICO | BCRP | las tres series tienen los 60 trimestres de 2011T1-2025T4
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | FIN correcto | etapa diagnostico
+2026-11-29 00:09:39 -0500 | 03_limpieza_datos | ======================================================================
+2026-11-29 00:13:33 -0500 | 03_limpieza_datos | ======================================================================
+2026-11-29 00:13:33 -0500 | 03_limpieza_datos | INICIO script 03 — limpieza de datos | etapa limpieza
+2026-11-29 00:13:33 -0500 | 03_limpieza_datos | Python 3.13.18 | pandas 2.2.3 | beautifulsoup4 4.13.5
+2026-11-29 00:13:33 -0500 | 03_limpieza_datos | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-29 00:13:33 -0500 | 03_limpieza_datos | Crudos de la SMV: 1200 archivos | 20 emisoras
+2026-11-29 00:15:41 -0500 | 03_limpieza_datos | LIMPIEZA | UNIDAD_CORREGIDA (rótulo en dólares con cifras en soles): ['73 2025T4 (comparativo 8,981,886 = cierre en soles de 2024T4)']
+2026-11-29 00:15:41 -0500 | 03_limpieza_datos | BCRP PN01764AM | «Producto bruto interno y demanda interna (índice 2007 = 100) - Manufactura - Manufactura no Primaria» | 180 meses | SHA-256 88963e1dd76bcb8141d215a11feb787267b593f60c71eaee2d9cf513cbccc10d
+2026-11-29 00:15:41 -0500 | 03_limpieza_datos | BCRP PN38705PM | «Índice de precios Lima Metropolitana (índice Dic.2021 = 100) - Índice de Precios al Consumidor (IPC)» | 180 meses | SHA-256 f2489efd593ae44b4438be806744159c477c9f8226e2de982a68a84e0484a793
+2026-11-29 00:15:41 -0500 | 03_limpieza_datos | BCRP PN01207PM | «Tipo de cambio - promedio del periodo (S/ por US$) - Interbancario - Promedio» | 180 meses | SHA-256 3e60a9521ae5bda221a816ab3d3695f7f6742db0cd675b6a408726c539472105
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | ingresos | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | costo_ventas | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | ganancia_bruta | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | utilidad_operativa | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | gasto_financiero | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | utilidad_neta | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | activo_total | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | ppe_neto | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | otros_pas_fin_corr | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | otros_pas_fin_nocorr | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | exclusión C9 | 45 UNACEM CORP SOCIEDAD ANONIMA ABIERTA - UNACEM CORP S.A.A. | 16 trimestres desde 2022T1 | costo de ventas 0 en todos
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | exclusión C9 | 57255 COMPAÑIA UNIVERSAL TEXTIL S.A. EN LIQUIDACION | 16 trimestres desde 2022T1 | costo de ventas 0 en todos
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | control | filas 1088 (20 emisoras × 56 trimestres) | duplicados emisora-periodo: 0
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | control | ingresos + costo de ventas = ganancia bruta: cuadran 1088 | no cuadran 0
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | control | GAT directo frente a GAO × GAF: diferencia máxima 2.27e-13 (solo detecta errores de programación)
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | control | estado_gao: {'valido': 945, 'utilidad_op_no_positiva': 121, 'utilidad_op_supera_ganancia_bruta': 21, 'ganancia_bruta_no_positiva': 1}
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | control | estado_gaf: {'valido': 928, 'utilidad_op_no_positiva': 120, 'utilidad_op_no_cubre_gasto_fin': 33, 'gasto_fin_inconsistente': 7}
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | control | filas de la base: 1088 | con GAO y GAF válidos (muestra común): 908 | con las variables del modelo completas en t: 1088
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | codigo_smv | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | emisora | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | periodo | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ingresos | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | costo_ventas | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ganancia_bruta | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | utilidad_operativa | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | gasto_financiero | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | utilidad_neta | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | activo_total | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ppe_neto | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | otros_pas_fin_corr | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | otros_pas_fin_nocorr | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | moneda_origen | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | tipo_cambio | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | activo_total_soles | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ingresos_soles | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | pbi_manuf_var | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ipc | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | gao | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | gaf | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | gat | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | roa | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | tangibilidad | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | endeudamiento_fin | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | crec_ventas | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ln_activos | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | estado_gao | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | estado_gaf | 0 | 0.0 %
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | moneda | emisoras con filas en dólares (2012T1-2025T4): {'30011': {'PEN': 15, 'USD': 41}, '330': {'USD': 56}}
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | LIMPIEZA | base procesada | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | FIN correcto | etapa limpieza
+2026-11-29 00:15:42 -0500 | 03_limpieza_datos | ======================================================================
+2026-11-29 00:22:38 -0500 | 03_limpieza_datos | ======================================================================
+2026-11-29 00:22:38 -0500 | 03_limpieza_datos | INICIO script 03 — limpieza de datos | etapa limpieza
+2026-11-29 00:22:38 -0500 | 03_limpieza_datos | Python 3.13.18 | pandas 2.2.3 | beautifulsoup4 4.13.5
+2026-11-29 00:22:38 -0500 | 03_limpieza_datos | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-29 00:22:38 -0500 | 03_limpieza_datos | Crudos de la SMV: 1200 archivos | 20 emisoras
+2026-11-29 00:24:45 -0500 | 03_limpieza_datos | LIMPIEZA | UNIDAD_CORREGIDA (rótulo en dólares con cifras en soles): ['73 2025T4 (comparativo 8,981,886 = cierre en soles de 2024T4)']
+2026-11-29 00:24:45 -0500 | 03_limpieza_datos | BCRP PN01764AM | «Producto bruto interno y demanda interna (índice 2007 = 100) - Manufactura - Manufactura no Primaria» | 180 meses | SHA-256 88963e1dd76bcb8141d215a11feb787267b593f60c71eaee2d9cf513cbccc10d
+2026-11-29 00:24:45 -0500 | 03_limpieza_datos | BCRP PN38705PM | «Índice de precios Lima Metropolitana (índice Dic.2021 = 100) - Índice de Precios al Consumidor (IPC)» | 180 meses | SHA-256 f2489efd593ae44b4438be806744159c477c9f8226e2de982a68a84e0484a793
+2026-11-29 00:24:45 -0500 | 03_limpieza_datos | BCRP PN01207PM | «Tipo de cambio - promedio del periodo (S/ por US$) - Interbancario - Promedio» | 180 meses | SHA-256 3e60a9521ae5bda221a816ab3d3695f7f6742db0cd675b6a408726c539472105
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | ingresos | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | costo_ventas | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | ganancia_bruta | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | utilidad_operativa | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | gasto_financiero | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | utilidad_neta | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | activo_total | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | ppe_neto | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | otros_pas_fin_corr | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | otros_pas_fin_nocorr | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | exclusión C9 | 45 UNACEM CORP SOCIEDAD ANONIMA ABIERTA - UNACEM CORP S.A.A. | 16 trimestres desde 2022T1 | costo de ventas 0 en todos
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | exclusión C9 | 57255 COMPAÑIA UNIVERSAL TEXTIL S.A. EN LIQUIDACION | 16 trimestres desde 2022T1 | costo de ventas 0 en todos
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | control | ingresos + costo de ventas = ganancia bruta: cuadran 1088 | no cuadran 0
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | control | GAT directo frente a GAO × GAF: diferencia máxima 2.27e-13 (solo detecta errores de programación)
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | control | estado_gao: {'valido': 945, 'utilidad_op_no_positiva': 121, 'utilidad_op_supera_ganancia_bruta': 21, 'ganancia_bruta_no_positiva': 1}
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | control | estado_gaf: {'valido': 928, 'utilidad_op_no_positiva': 120, 'utilidad_op_no_cubre_gasto_fin': 33, 'gasto_fin_inconsistente': 7}
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | control | filas de la base: 1088 | con GAO y GAF válidos (muestra común): 908 | con las variables del modelo completas en t: 1088
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | codigo_smv | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | emisora | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | periodo | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ingresos | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | costo_ventas | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ganancia_bruta | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | utilidad_operativa | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | gasto_financiero | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | utilidad_neta | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | activo_total | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ppe_neto | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | otros_pas_fin_corr | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | otros_pas_fin_nocorr | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | moneda_origen | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | tipo_cambio | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | activo_total_soles | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ingresos_soles | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | pbi_manuf_var | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ipc | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | gao | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | gaf | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | gat | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | roa | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | tangibilidad | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | endeudamiento_fin | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | crec_ventas | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ln_activos | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | estado_gao | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | estado_gaf | 0 | 0.0 %
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | moneda | emisoras con filas en dólares (2012T1-2025T4): {'30011': {'PEN': 15, 'USD': 41}, '330': {'USD': 56}}
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | LIMPIEZA | base procesada | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | FIN correcto | etapa limpieza
+2026-11-29 00:24:46 -0500 | 03_limpieza_datos | ======================================================================
+2026-11-29 00:27:46 -0500 | 03_limpieza_datos | ======================================================================
+2026-11-29 00:27:46 -0500 | 03_limpieza_datos | INICIO script 03 — limpieza de datos | etapa limpieza
+2026-11-29 00:27:46 -0500 | 03_limpieza_datos | Python 3.13.18 | pandas 2.2.3 | beautifulsoup4 4.13.5
+2026-11-29 00:27:46 -0500 | 03_limpieza_datos | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-29 00:27:46 -0500 | 03_limpieza_datos | Crudos de la SMV: 1200 archivos | 20 emisoras
+2026-11-29 00:29:54 -0500 | 03_limpieza_datos | LIMPIEZA | UNIDAD_CORREGIDA (rótulo en dólares con cifras en soles): ['73 2025T4 (comparativo 8,981,886 = cierre en soles de 2024T4)']
+2026-11-29 00:29:54 -0500 | 03_limpieza_datos | BCRP PN01764AM | «Producto bruto interno y demanda interna (índice 2007 = 100) - Manufactura - Manufactura no Primaria» | 180 meses | SHA-256 88963e1dd76bcb8141d215a11feb787267b593f60c71eaee2d9cf513cbccc10d
+2026-11-29 00:29:54 -0500 | 03_limpieza_datos | BCRP PN38705PM | «Índice de precios Lima Metropolitana (índice Dic.2021 = 100) - Índice de Precios al Consumidor (IPC)» | 180 meses | SHA-256 f2489efd593ae44b4438be806744159c477c9f8226e2de982a68a84e0484a793
+2026-11-29 00:29:54 -0500 | 03_limpieza_datos | BCRP PN01207PM | «Tipo de cambio - promedio del periodo (S/ por US$) - Interbancario - Promedio» | 180 meses | SHA-256 3e60a9521ae5bda221a816ab3d3695f7f6742db0cd675b6a408726c539472105
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | ingresos | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | costo_ventas | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | ganancia_bruta | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | utilidad_operativa | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | gasto_financiero | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | utilidad_neta | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | activo_total | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | ppe_neto | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | otros_pas_fin_corr | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | otros_pas_fin_nocorr | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | exclusión C9 | 45 UNACEM CORP SOCIEDAD ANONIMA ABIERTA - UNACEM CORP S.A.A. | 16 trimestres desde 2022T1 | costo de ventas 0 en todos
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | exclusión C9 | 57255 COMPAÑIA UNIVERSAL TEXTIL S.A. EN LIQUIDACION | 16 trimestres desde 2022T1 | costo de ventas 0 en todos
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | control | filas 1088 | 20 emisoras | 56 trimestres | panel no balanceado por la regla C9 | duplicados emisora-periodo: 0
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | control | ingresos + costo de ventas = ganancia bruta: cuadran 1088 | no cuadran 0
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | control | GAT directo frente a GAO × GAF: diferencia máxima 2.27e-13 (solo detecta errores de programación)
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | control | estado_gao: {'valido': 945, 'utilidad_op_no_positiva': 121, 'utilidad_op_supera_ganancia_bruta': 21, 'ganancia_bruta_no_positiva': 1}
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | control | estado_gaf: {'valido': 928, 'utilidad_op_no_positiva': 120, 'utilidad_op_no_cubre_gasto_fin': 33, 'gasto_fin_inconsistente': 7}
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | control | filas de la base: 1088 | con GAO y GAF válidos (muestra común): 908 | con las variables del modelo completas en t: 1088
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | codigo_smv | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | emisora | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | periodo | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ingresos | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | costo_ventas | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ganancia_bruta | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | utilidad_operativa | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | gasto_financiero | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | utilidad_neta | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | activo_total | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ppe_neto | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | otros_pas_fin_corr | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | otros_pas_fin_nocorr | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | moneda_origen | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | tipo_cambio | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | activo_total_soles | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ingresos_soles | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | pbi_manuf_var | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ipc | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | gao | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | gaf | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | gat | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | roa | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | tangibilidad | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | endeudamiento_fin | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | crec_ventas | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ln_activos | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | estado_gao | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | estado_gaf | 0 | 0.0 %
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | moneda | emisoras con filas en dólares (2012T1-2025T4): {'30011': {'PEN': 15, 'USD': 41}, '330': {'USD': 56}}
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | base procesada | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | FIN correcto | etapa limpieza
+2026-11-29 00:29:55 -0500 | 03_limpieza_datos | ======================================================================
