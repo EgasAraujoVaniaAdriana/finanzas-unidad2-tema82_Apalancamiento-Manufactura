@@ -56,6 +56,10 @@ Reglas principales (detalle en los comentarios de cada bloque):
      Las columnas estado_gao y estado_gaf indican si cada valor tiene sentido
      (la fórmula de punto pierde sentido con pérdidas o cerca del punto de
      equilibrio; Dudycz, 2024); el script 04 usa solo las filas válidas.
+  6. Exclusiones: desde 2022T1 salen de la base UNACEM (45) y Compañía
+     Universal Textil (57255), porque ya no tienen actividad manufacturera
+     propia (constante EXCLUSIONES; evidencia en incidencias_fuente.md).
+     La base queda con 1 088 filas emisora-trimestre.
 
 Fuentes (APA 7.ª):
   Banco Central de Reserva del Perú. (2026). BCRPData [Series PN01764AM,
@@ -161,7 +165,7 @@ TITULOS = {
 VACIO_COMO_CERO = set()
 
 
-# Emisora-trimestres que salen de la base (regla C9): desde 2022T1 estas dos
+# Emisora-trimestres que salen de la base (regla 6 del docstring): desde 2022T1 estas dos
 # emisoras no tienen actividad manufacturera propia (UNACEM 45 y Compañía
 # Universal Textil 57255; evidencia en incidencias_fuente.md). La etapa
 # limpieza comprueba que el costo de ventas sea 0 en cada trimestre excluido;
@@ -537,7 +541,7 @@ def etapa_diagnostico(registros):
     registrar(f"DIAGNOSTICO | arrendamientos | líneas propias en el balance: "
               f"{dict(arrend) if arrend else 'ninguna (estarían dentro de Otros Pasivos Financieros y de la PPE)'}")
 
-    # 6. Subsidiarias (C10): peso mediano en el activo y posición de la línea de resultados.
+    # 6. Subsidiarias: peso mediano en el activo y posición de la línea de resultados.
     for codigo in sorted({r["codigo"] for r in registros}, key=int):
         pesos, posicion = [], Counter()
         for r in (x for x in registros if x["codigo"] == codigo):
@@ -588,7 +592,7 @@ def etapa_diagnostico(registros):
 # ETAPA «limpieza»: construye la base procesada y deja los controles en el log
 # ---------------------------------------------------------------------------
 def estado_gao(gb, uo):
-    """Validez del GAO (diseño 2.3), en este orden."""
+    """Validez del GAO: se prueban las condiciones en este orden."""
     if gb is None or uo is None:
         return "dato_faltante"
     if uo <= 0:
@@ -602,8 +606,8 @@ def estado_gao(gb, uo):
 
 def estado_gaf(uo, gasto_fuente):
     """
-    Validez del GAF (diseño 2.3), en este orden. El gasto financiero viene
-    negativo en la fuente: GF = -valor de la fuente (C4). Si la fuente lo trae
+    Validez del GAF: se prueban las condiciones en este orden. El gasto
+    financiero viene negativo en la fuente: GF = -valor de la fuente. Si lo trae
     positivo, no se corrige con el valor absoluto: se marca como inconsistente.
     """
     if uo is None or gasto_fuente is None:
@@ -651,13 +655,13 @@ def etapa_limpieza(registros):
             return None
         return valor * tc[periodo] if monedas[(codigo, periodo)] == "USD" else valor
 
-    # Regla C9: emisora-trimestres sin actividad manufacturera propia (ver EXCLUSIONES).
+    # Regla 6 del docstring: emisora-trimestres sin actividad manufacturera propia (ver EXCLUSIONES).
     excluidas = sorted((c, p) for (c, p) in montos if c in EXCLUSIONES and p >= EXCLUSIONES[c])
     con_costo = [f"{c} {p}" for c, p in excluidas if montos[(c, p)]["costo_ventas"] != 0]
     if con_costo:
         raise Detener(f"EXCLUSIONES: trimestres excluidos con costo de ventas distinto de 0: {con_costo}")
     for c in EXCLUSIONES:
-        registrar(f"LIMPIEZA | exclusión C9 | {c} {nombres[c]} | "
+        registrar(f"LIMPIEZA | exclusión | {c} {nombres[c]} | "
                   f"{sum(1 for x, _ in excluidas if x == c)} trimestres desde {EXCLUSIONES[c]} | "
                   f"costo de ventas 0 en todos")
 
@@ -671,11 +675,11 @@ def etapa_limpieza(registros):
                 continue
             m = montos[(codigo, periodo)]
             gb, uo, gasto = m["ganancia_bruta"], m["utilidad_operativa"], m["gasto_financiero"]
-            gf = None if gasto is None else -gasto                      # C4: conversión con signo
+            gf = None if gasto is None else -gasto                      # gasto con signo cambiado (la fuente lo trae negativo)
             activo, activo_soles = m["activo_total"], en_soles(codigo, periodo, "activo_total")
             ventas_t = en_soles(codigo, periodo, "ingresos")
             ventas_t4 = en_soles(codigo, periodo_menos(periodo, 4), "ingresos")
-            # crec_ventas real: t-4 se busca por periodo; vacía si t-4 falta o es <= 0 (C8).
+            # crec_ventas real: t-4 se busca por periodo; vacía si t-4 falta o es <= 0.
             crec = None
             if ventas_t is not None and ventas_t4 is not None and ventas_t4 > 0:
                 crec = ((ventas_t / ipc[periodo]) / (ventas_t4 / ipc[periodo_menos(periodo, 4)]) - 1) * 100
@@ -706,7 +710,7 @@ def etapa_limpieza(registros):
     if base[["pbi_manuf_var", "ipc", "tipo_cambio"]].isna().any().any():
         raise Detener("el PBI, el IPC o el tipo de cambio quedaron vacíos en algún trimestre")
     registrar(f"LIMPIEZA | control | filas {len(base)} | {base['codigo_smv'].nunique()} emisoras | "
-              f"{base['periodo'].nunique()} trimestres | panel no balanceado por la regla C9 | "
+              f"{base['periodo'].nunique()} trimestres | panel no balanceado por las exclusiones | "
               f"duplicados emisora-periodo: 0")
     gb_ok = base.dropna(subset=["ingresos", "costo_ventas", "ganancia_bruta"])
     descuadre = (gb_ok["ingresos"] + gb_ok["costo_ventas"] - gb_ok["ganancia_bruta"]).abs() >= 1

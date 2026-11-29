@@ -6514,3 +6514,63 @@
 2026-11-29 00:29:55 -0500 | 03_limpieza_datos | LIMPIEZA | base procesada | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
 2026-11-29 00:29:55 -0500 | 03_limpieza_datos | FIN correcto | etapa limpieza
 2026-11-29 00:29:55 -0500 | 03_limpieza_datos | ======================================================================
+2026-11-29 01:16:43 -0500 | 03_limpieza_datos | ======================================================================
+2026-11-29 01:16:43 -0500 | 03_limpieza_datos | INICIO script 03 — limpieza de datos | etapa limpieza
+2026-11-29 01:16:43 -0500 | 03_limpieza_datos | Python 3.13.18 | pandas 2.2.3 | beautifulsoup4 4.13.5
+2026-11-29 01:16:43 -0500 | 03_limpieza_datos | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-29 01:16:43 -0500 | 03_limpieza_datos | Crudos de la SMV: 1200 archivos | 20 emisoras
+2026-11-29 01:18:50 -0500 | 03_limpieza_datos | LIMPIEZA | UNIDAD_CORREGIDA (rótulo en dólares con cifras en soles): ['73 2025T4 (comparativo 8,981,886 = cierre en soles de 2024T4)']
+2026-11-29 01:18:50 -0500 | 03_limpieza_datos | BCRP PN01764AM | «Producto bruto interno y demanda interna (índice 2007 = 100) - Manufactura - Manufactura no Primaria» | 180 meses | SHA-256 88963e1dd76bcb8141d215a11feb787267b593f60c71eaee2d9cf513cbccc10d
+2026-11-29 01:18:50 -0500 | 03_limpieza_datos | BCRP PN38705PM | «Índice de precios Lima Metropolitana (índice Dic.2021 = 100) - Índice de Precios al Consumidor (IPC)» | 180 meses | SHA-256 f2489efd593ae44b4438be806744159c477c9f8226e2de982a68a84e0484a793
+2026-11-29 01:18:50 -0500 | 03_limpieza_datos | BCRP PN01207PM | «Tipo de cambio - promedio del periodo (S/ por US$) - Interbancario - Promedio» | 180 meses | SHA-256 3e60a9521ae5bda221a816ab3d3695f7f6742db0cd675b6a408726c539472105
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | ingresos | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | costo_ventas | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | ganancia_bruta | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | utilidad_operativa | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | gasto_financiero | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | utilidad_neta | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | activo_total | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | ppe_neto | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | otros_pas_fin_corr | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | lectura | otros_pas_fin_nocorr | con valor 1200 | vacío 0 | fila no encontrada 0
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | exclusión | 45 UNACEM CORP SOCIEDAD ANONIMA ABIERTA - UNACEM CORP S.A.A. | 16 trimestres desde 2022T1 | costo de ventas 0 en todos
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | exclusión | 57255 COMPAÑIA UNIVERSAL TEXTIL S.A. EN LIQUIDACION | 16 trimestres desde 2022T1 | costo de ventas 0 en todos
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | control | filas 1088 | 20 emisoras | 56 trimestres | panel no balanceado por las exclusiones | duplicados emisora-periodo: 0
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | control | ingresos + costo de ventas = ganancia bruta: cuadran 1088 | no cuadran 0
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | control | GAT directo frente a GAO × GAF: diferencia máxima 2.27e-13 (solo detecta errores de programación)
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | control | estado_gao: {'valido': 945, 'utilidad_op_no_positiva': 121, 'utilidad_op_supera_ganancia_bruta': 21, 'ganancia_bruta_no_positiva': 1}
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | control | estado_gaf: {'valido': 928, 'utilidad_op_no_positiva': 120, 'utilidad_op_no_cubre_gasto_fin': 33, 'gasto_fin_inconsistente': 7}
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | control | filas de la base: 1088 | con GAO y GAF válidos (muestra común): 908 | con las variables del modelo completas en t: 1088
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | codigo_smv | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | emisora | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | periodo | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ingresos | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | costo_ventas | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ganancia_bruta | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | utilidad_operativa | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | gasto_financiero | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | utilidad_neta | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | activo_total | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ppe_neto | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | otros_pas_fin_corr | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | otros_pas_fin_nocorr | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | moneda_origen | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | tipo_cambio | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | activo_total_soles | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ingresos_soles | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | pbi_manuf_var | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ipc | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | gao | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | gaf | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | gat | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | roa | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | tangibilidad | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | endeudamiento_fin | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | crec_ventas | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | ln_activos | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | estado_gao | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | vacíos | estado_gaf | 0 | 0.0 %
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | moneda | emisoras con filas en dólares (2012T1-2025T4): {'30011': {'PEN': 15, 'USD': 41}, '330': {'USD': 56}}
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | base procesada | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | FIN correcto | etapa limpieza
+2026-11-29 01:18:51 -0500 | 03_limpieza_datos | ======================================================================
