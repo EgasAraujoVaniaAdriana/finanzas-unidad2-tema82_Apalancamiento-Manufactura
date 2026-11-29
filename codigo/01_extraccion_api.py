@@ -44,6 +44,11 @@ Ejecución (desde la raíz del proyecto):
 BCRPData no requiere clave de API. Documentación oficial de la API:
 https://estadisticas.bcrp.gob.pe/estadisticas/series/ayuda/api
 
+Fuente (APA 7.ª):
+  Banco Central de Reserva del Perú. (2026). BCRPData [Series PN01764AM,
+    PN38705PM y PN01207PM]. Consultado el 23 y el 28 de noviembre de 2026.
+    https://estadisticas.bcrp.gob.pe/estadisticas/series/api
+
 Uso de inteligencia artificial:
   Este script se escribió con apoyo de un asistente de IA (Claude, de
   Anthropic) para redactar y revisar el código. La estudiante decidió las
