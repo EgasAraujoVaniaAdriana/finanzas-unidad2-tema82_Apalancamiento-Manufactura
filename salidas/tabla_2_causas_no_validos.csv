@@ -1,0 +1,11 @@
+Grado,Estado,Condición,N,%
+GAO,valido,Ganancia bruta ≥ utilidad operativa > 0 (GAO ≥ 1),945,86.9
+GAO,dato_faltante,Falta la ganancia bruta o la utilidad operativa,0,0.0
+GAO,utilidad_op_no_positiva,Utilidad operativa ≤ 0,121,11.1
+GAO,ganancia_bruta_no_positiva,Utilidad operativa > 0 y ganancia bruta ≤ 0,1,0.1
+GAO,utilidad_op_supera_ganancia_bruta,Utilidad operativa > ganancia bruta > 0 (GAO entre 0 y 1),21,1.9
+GAF,valido,Utilidad operativa > gasto financiero ≥ 0,928,85.3
+GAF,dato_faltante,Falta la utilidad operativa o el gasto financiero,0,0.0
+GAF,gasto_fin_inconsistente,El gasto financiero viene positivo en la fuente,7,0.6
+GAF,utilidad_op_no_positiva,Utilidad operativa ≤ 0,120,11.0
+GAF,utilidad_op_no_cubre_gasto_fin,0 < utilidad operativa ≤ gasto financiero,33,3.0

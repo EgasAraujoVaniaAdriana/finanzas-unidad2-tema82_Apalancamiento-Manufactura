@@ -1,0 +1,18 @@
+variable,(1) Principal,(2) Efectos de periodo,(3) Sin subsidiarias
+Tangibilidad (t-1),0.0040,0.0006,-0.0271***
+,(0.0103),(0.0099),(0.0093)
+Endeudamiento financiero (t-1),-0.0264**,-0.0269**,-0.0300**
+,(0.0117),(0.0123),(0.0121)
+Crecimiento real de las ventas,0.0112***,0.0115***,0.0123***
+,(0.0026),(0.0025),(0.0033)
+Δ ln(activo real) (t-1),-1.6926,-1.6386,-4.2549
+,(2.8318),(2.7730),(4.6190)
+Variación del PBI manufacturero,-0.0053**,—,-0.0053*
+,(0.0027),,(0.0031)
+Variables de trimestre (T2-T4),Sí,Absorbidas,Sí
+Prueba conjunta de las variables de trimestre (p-valor),0.0000,—,0.0009
+Efecto fijo de emisora,Sí,Sí,Sí
+Efectos fijos de periodo,No,Sí,No
+Emisoras,20,20,14
+Observaciones,1048,1048,740
+R² dentro,0.0678,0.0556,0.1250

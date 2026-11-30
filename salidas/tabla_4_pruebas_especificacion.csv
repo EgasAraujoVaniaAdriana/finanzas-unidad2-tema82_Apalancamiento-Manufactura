@@ -1,0 +1,6 @@
+prueba,hipotesis_nula,estadistico,gl,p_valor,decision
+F de efectos fijos,Todas las emisoras tienen la misma constante,F = 62.685,"(19, 1020)",0.0000,Se requiere efecto fijo de emisora
+Hausman,El efecto aleatorio es consistente,χ² = 4.100,8,0.8480,No distingue entre efecto fijo y aleatorio (referencial)
+Mundlak (robusta),Las medias por emisora no explican el ROA,χ² = 35.105,4,0.0000,Corresponde el efecto fijo
+Wooldridge,Sin autocorrelación de primer orden,F = 0.010,"(1, 19)",0.9216,Sin evidencia de autocorrelación
+Wald modificada,Varianza del error igual entre emisoras,χ² = 5156.786,20,0.0000,Hay heterocedasticidad: errores agrupados por emisora

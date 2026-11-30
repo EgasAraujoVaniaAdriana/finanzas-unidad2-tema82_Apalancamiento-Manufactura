@@ -1,0 +1,8 @@
+variable,prueba,estadistico,gl,p_valor,conclusion
+ROA,Fisher-ADF (panel),304.122,40,0.0000,estacionaria
+Tangibilidad,Fisher-ADF (panel),112.228,40,0.0000,estacionaria
+Endeudamiento financiero,Fisher-ADF (panel),79.976,40,0.0002,estacionaria
+Crecimiento real de las ventas,Fisher-ADF (panel),339.509,40,0.0000,estacionaria
+ln(activo real),Fisher-ADF (panel),42.609,40,0.3595,con raíz unitaria
+Variación del PBI manufacturero,ADF (serie),-4.891,—,0.0000,estacionaria
+Δ ln(activo real) (primera diferencia),Fisher-ADF (panel),651.588,40,0.0000,estacionaria

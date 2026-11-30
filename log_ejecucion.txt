@@ -6574,3 +6574,613 @@
 2026-11-29 01:18:51 -0500 | 03_limpieza_datos | LIMPIEZA | base procesada | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
 2026-11-29 01:18:51 -0500 | 03_limpieza_datos | FIN correcto | etapa limpieza
 2026-11-29 01:18:51 -0500 | 03_limpieza_datos | ======================================================================
+2026-11-30 06:40:29 -0500 | 04_analisis | ======================================================================
+2026-11-30 06:40:29 -0500 | 04_analisis | INICIO script 04 — análisis | salida: tabla_1
+2026-11-30 06:40:29 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 06:40:29 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 06:40:29 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 06:40:29 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 06:40:29 -0500 | 04_analisis | SALIDA | salidas/tabla_1_estadisticos_grados.csv | 4 filas | SHA-256 4af7edf035ceb86f15372f2c99ad4f92599e0721dc8d3a9868a5906c5f3bdc12
+2026-11-30 06:40:29 -0500 | 04_analisis | TABLA 1 | GAO (veces): N 945, mediana 2.16, media 9.34 | GAF (veces): N 928, mediana 1.19, media 3.51 | GAT (veces): N 908, mediana 2.61, media 24.58 | Parte operativa del GAT (%): N 908, mediana 74.7, media —
+2026-11-30 06:40:29 -0500 | 04_analisis | FIN correcto | salida: tabla_1 | en salidas/ hay 1 tablas y 0 figuras
+2026-11-30 06:40:29 -0500 | 04_analisis | ======================================================================
+2026-11-30 06:47:10 -0500 | 04_analisis | ======================================================================
+2026-11-30 06:47:10 -0500 | 04_analisis | INICIO script 04 — análisis | salida: tabla_2
+2026-11-30 06:47:10 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 06:47:10 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 06:47:10 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 06:47:10 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 06:47:10 -0500 | 04_analisis | SALIDA | salidas/tabla_2_causas_no_validos.csv | 10 filas | SHA-256 798c443c887e3e62c1e12ecf62f0abd74406905ba37fd7b91f8747a9828bca25
+2026-11-30 06:47:10 -0500 | 04_analisis | FIN correcto | salida: tabla_2 | en salidas/ hay 2 tablas y 0 figuras
+2026-11-30 06:47:10 -0500 | 04_analisis | ======================================================================
+2026-11-30 06:51:41 -0500 | 04_analisis | ======================================================================
+2026-11-30 06:51:41 -0500 | 04_analisis | INICIO script 04 — análisis | salida: figura_1
+2026-11-30 06:51:41 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 06:51:41 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 06:51:41 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 06:51:41 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 06:51:41 -0500 | 04_analisis | FIGURA 1 | mediana del GAO por año | 2012 2.06 | 2013 2.04 | 2014 2.20 | 2015 2.20 | 2016 2.22 | 2017 2.26 | 2018 2.03 | 2019 2.12 | 2020 2.23 | 2021 1.99 | 2022 2.11 | 2023 2.31 | 2024 2.15 | 2025 2.40
+2026-11-30 06:51:41 -0500 | 04_analisis | FIGURA 1 | mediana del GAF por año | 2012 1.10 | 2013 1.14 | 2014 1.12 | 2015 1.19 | 2016 1.24 | 2017 1.21 | 2018 1.21 | 2019 1.22 | 2020 1.16 | 2021 1.08 | 2022 1.22 | 2023 1.36 | 2024 1.34 | 2025 1.28
+2026-11-30 06:51:41 -0500 | 04_analisis | FIGURA 1 | mediana del GAT por año | 2012 2.28 | 2013 2.13 | 2014 2.30 | 2015 2.49 | 2016 2.74 | 2017 2.85 | 2018 2.49 | 2019 2.67 | 2020 2.60 | 2021 2.36 | 2022 2.61 | 2023 3.73 | 2024 3.17 | 2025 3.52
+2026-11-30 06:51:42 -0500 | 04_analisis | SALIDA | salidas/figura_1_grados_por_anio.png | SHA-256 55a2bd37b2c47ad32af57c0b6f5191a6df643b3c98b69d8a27f441717738fe34
+2026-11-30 06:51:42 -0500 | 04_analisis | FIN correcto | salida: figura_1 | en salidas/ hay 2 tablas y 1 figuras
+2026-11-30 06:51:42 -0500 | 04_analisis | ======================================================================
+2026-11-30 06:53:51 -0500 | 04_analisis | ======================================================================
+2026-11-30 06:53:51 -0500 | 04_analisis | INICIO script 04 — análisis | salida: figura_2
+2026-11-30 06:53:51 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 06:53:51 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 06:53:51 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 06:53:51 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 06:53:51 -0500 | 04_analisis | SALIDA | salidas/figura_2_validez_por_causa.png | SHA-256 3448a927dd8b687a849ffc15bf0d3f6c359c6dde44a322cf91bcd8100d988e89
+2026-11-30 06:53:51 -0500 | 04_analisis | FIGURA 2 | Válido por año | 2012 66 | 2013 65 | 2014 71 | 2015 68 | 2016 72 | 2017 73 | 2018 68 | 2019 64 | 2020 56 | 2021 70 | 2022 63 | 2023 51 | 2024 60 | 2025 61
+2026-11-30 06:53:51 -0500 | 04_analisis | FIGURA 2 | Pérdida operativa por año | 2012 10 | 2013 6 | 2014 8 | 2015 6 | 2016 5 | 2017 5 | 2018 7 | 2019 14 | 2020 17 | 2021 5 | 2022 4 | 2023 14 | 2024 12 | 2025 8
+2026-11-30 06:53:51 -0500 | 04_analisis | FIGURA 2 | UO no cubre el gasto financiero por año | 2012 3 | 2013 4 | 2014 1 | 2015 3 | 2016 2 | 2017 0 | 2018 2 | 2019 1 | 2020 6 | 2021 3 | 2022 3 | 2023 4 | 2024 0 | 2025 1
+2026-11-30 06:53:51 -0500 | 04_analisis | FIGURA 2 | GAO menor que 1 por año | 2012 0 | 2013 2 | 2014 0 | 2015 3 | 2016 1 | 2017 2 | 2018 3 | 2019 1 | 2020 1 | 2021 2 | 2022 0 | 2023 3 | 2024 0 | 2025 2
+2026-11-30 06:53:51 -0500 | 04_analisis | FIGURA 2 | Gasto financiero positivo por año | 2012 1 | 2013 3 | 2014 0 | 2015 0 | 2016 0 | 2017 0 | 2018 0 | 2019 0 | 2020 0 | 2021 0 | 2022 2 | 2023 0 | 2024 0 | 2025 0
+2026-11-30 06:53:51 -0500 | 04_analisis | FIN correcto | salida: figura_2 | en salidas/ hay 2 tablas y 2 figuras
+2026-11-30 06:53:51 -0500 | 04_analisis | ======================================================================
+2026-11-30 06:58:29 -0500 | 04_analisis | ======================================================================
+2026-11-30 06:58:29 -0500 | 04_analisis | INICIO script 04 — análisis | salida: figura_3
+2026-11-30 06:58:29 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 06:58:29 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 06:58:29 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 06:58:29 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 06:58:30 -0500 | 04_analisis | SALIDA | salidas/figura_3_gao_pbi.png | SHA-256 eba564615c151a51bc08cae7bb41e6ae81462b2449fe619b61e0084a9aeefa99
+2026-11-30 06:58:30 -0500 | 04_analisis | FIGURA 3 | variación promedio del PBI manufacturero por año (%) | 2012 -0.58 | 2013 3.60 | 2014 -1.48 | 2015 -2.50 | 2016 -1.60 | 2017 -0.88 | 2018 3.33 | 2019 1.10 | 2020 -16.92 | 2021 32.70 | 2022 2.39 | 2023 -7.93 | 2024 3.28 | 2025 2.05
+2026-11-30 06:58:30 -0500 | 04_analisis | FIN correcto | salida: figura_3 | en salidas/ hay 2 tablas y 3 figuras
+2026-11-30 06:58:30 -0500 | 04_analisis | ======================================================================
+2026-11-30 07:09:19 -0500 | 04_analisis | ======================================================================
+2026-11-30 07:09:19 -0500 | 04_analisis | INICIO script 04 — análisis | salida: figura_2
+2026-11-30 07:09:19 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 07:09:19 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 07:09:19 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 07:09:19 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 07:09:19 -0500 | 04_analisis | SALIDA | salidas/figura_2_validez_por_causa.png | SHA-256 3448a927dd8b687a849ffc15bf0d3f6c359c6dde44a322cf91bcd8100d988e89
+2026-11-30 07:09:19 -0500 | 04_analisis | FIGURA 2 | Válido por año | 2012 66 | 2013 65 | 2014 71 | 2015 68 | 2016 72 | 2017 73 | 2018 68 | 2019 64 | 2020 56 | 2021 70 | 2022 63 | 2023 51 | 2024 60 | 2025 61
+2026-11-30 07:09:19 -0500 | 04_analisis | FIGURA 2 | Pérdida operativa por año | 2012 10 | 2013 6 | 2014 8 | 2015 6 | 2016 5 | 2017 5 | 2018 7 | 2019 14 | 2020 17 | 2021 5 | 2022 4 | 2023 14 | 2024 12 | 2025 8
+2026-11-30 07:09:19 -0500 | 04_analisis | FIGURA 2 | UO no cubre el gasto financiero por año | 2012 3 | 2013 4 | 2014 1 | 2015 3 | 2016 2 | 2017 0 | 2018 2 | 2019 1 | 2020 6 | 2021 3 | 2022 3 | 2023 4 | 2024 0 | 2025 1
+2026-11-30 07:09:19 -0500 | 04_analisis | FIGURA 2 | GAO menor que 1 por año | 2012 0 | 2013 2 | 2014 0 | 2015 3 | 2016 1 | 2017 2 | 2018 3 | 2019 1 | 2020 1 | 2021 2 | 2022 0 | 2023 3 | 2024 0 | 2025 2
+2026-11-30 07:09:19 -0500 | 04_analisis | FIGURA 2 | Gasto financiero positivo por año | 2012 1 | 2013 3 | 2014 0 | 2015 0 | 2016 0 | 2017 0 | 2018 0 | 2019 0 | 2020 0 | 2021 0 | 2022 2 | 2023 0 | 2024 0 | 2025 0
+2026-11-30 07:09:19 -0500 | 04_analisis | FIGURA 2 | emisoras con al menos un trimestre de pérdida operativa por año | 2012 5 de 20 | 2013 3 de 20 | 2014 3 de 20 | 2015 4 de 20 | 2016 3 de 20 | 2017 2 de 20 | 2018 5 de 20 | 2019 9 de 20 | 2020 14 de 20 | 2021 3 de 20 | 2022 4 de 18 | 2023 7 de 18 | 2024 6 de 18 | 2025 6 de 18
+2026-11-30 07:09:19 -0500 | 04_analisis | FIN correcto | salida: figura_2 | en salidas/ hay 2 tablas y 3 figuras
+2026-11-30 07:09:19 -0500 | 04_analisis | ======================================================================
+2026-11-30 07:18:11 -0500 | 04_analisis | ======================================================================
+2026-11-30 07:18:11 -0500 | 04_analisis | INICIO script 04 — análisis | salida: tabla_3
+2026-11-30 07:18:11 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 07:18:11 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 07:18:11 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 07:18:11 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 07:18:11 -0500 | 04_analisis | SPEARMAN | tangibilidad y gao | rho = 0.124 | p-valor = 0.0001 | N = 945
+2026-11-30 07:18:11 -0500 | 04_analisis | SPEARMAN | endeudamiento_fin y gaf | rho = 0.561 | p-valor = 0.0000 | N = 928
+2026-11-30 07:18:12 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 07:18:12 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 07:18:12 -0500 | 04_analisis | SALIDA | salidas/tabla_3_estadisticos_modelo.csv | 6 filas | SHA-256 a95dbb3c3005e4404cb56ee9cb266b61cc08b2fd24fb947ce80d07220af18976
+2026-11-30 07:18:12 -0500 | 04_analisis | FIN correcto | salida: tabla_3 | en salidas/ hay 3 tablas y 3 figuras
+2026-11-30 07:18:12 -0500 | 04_analisis | ======================================================================
+2026-11-30 07:42:11 -0500 | 04_analisis | ======================================================================
+2026-11-30 07:42:11 -0500 | 04_analisis | INICIO script 04 — análisis | salida: tabla_A1
+2026-11-30 07:42:11 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 07:42:11 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 07:42:11 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 07:42:11 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 07:42:11 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 07:42:11 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 07:42:11 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 07:42:11 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 07:42:11 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 07:42:11 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 07:42:11 -0500 | 04_analisis | SALIDA | salidas/tabla_A1_raiz_unitaria.csv | 6 filas | SHA-256 c388d802d54feb7789ea03440ee4401ed395a0ac5a9cb448cc7be7c67d4f9dcd
+2026-11-30 07:42:11 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 07:42:11 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 07:42:11 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 07:42:11 -0500 | 04_analisis | FIN correcto | salida: tabla_A1 | en salidas/ hay 4 tablas y 3 figuras
+2026-11-30 07:42:11 -0500 | 04_analisis | ======================================================================
+2026-11-30 07:49:41 -0500 | 04_analisis | ======================================================================
+2026-11-30 07:49:41 -0500 | 04_analisis | INICIO script 04 — análisis | salida: tabla_A1
+2026-11-30 07:49:41 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 07:49:41 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 07:49:41 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 07:49:41 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 07:49:41 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 07:49:41 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 07:49:41 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 07:49:41 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 07:49:42 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 07:49:42 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 07:49:42 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 07:49:42 -0500 | 04_analisis | SALIDA | salidas/tabla_A1_raiz_unitaria.csv | 7 filas | SHA-256 48d0865eabe53084489a83df4517c469c241ae9d2754badd176e825dd0538243
+2026-11-30 07:49:42 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 07:49:42 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 07:49:42 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 07:49:42 -0500 | 04_analisis | FIN correcto | salida: tabla_A1 | en salidas/ hay 4 tablas y 3 figuras
+2026-11-30 07:49:42 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:02:55 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:02:55 -0500 | 04_analisis | INICIO script 04 — análisis | salida: tabla_3
+2026-11-30 08:02:55 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 08:02:55 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 08:02:55 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 08:02:55 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 08:02:55 -0500 | 04_analisis | SPEARMAN | tangibilidad y gao | rho = 0.124 | p-valor = 0.0001 | N = 945
+2026-11-30 08:02:55 -0500 | 04_analisis | SPEARMAN | endeudamiento_fin y gaf | rho = 0.561 | p-valor = 0.0000 | N = 928
+2026-11-30 08:02:55 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:02:55 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:02:56 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 08:02:56 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:02:56 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 08:02:56 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 08:02:56 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 08:02:56 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 08:02:56 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 08:02:56 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 08:02:56 -0500 | 04_analisis | SALIDA | salidas/tabla_3_estadisticos_modelo.csv | 6 filas | SHA-256 606a64eead982303c65cd7e7cc714d19999eef56abd4eeaa01ad27bcec76cd39
+2026-11-30 08:02:56 -0500 | 04_analisis | FIN correcto | salida: tabla_3 | en salidas/ hay 4 tablas y 3 figuras
+2026-11-30 08:02:56 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:03:44 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:03:44 -0500 | 04_analisis | INICIO script 04 — análisis | salida: tabla_4
+2026-11-30 08:03:44 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 08:03:44 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 08:03:44 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 08:03:44 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 08:03:44 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:03:44 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:03:45 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 08:03:45 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:03:45 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 08:03:45 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 08:03:45 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 08:03:45 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 08:03:45 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 08:03:45 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 08:03:45 -0500 | 04_analisis | PRUEBA | F de efectos fijos | F = 62.685 | gl (19, 1020) | p-valor = 0.0000 | Se requiere efecto fijo de emisora
+2026-11-30 08:03:45 -0500 | 04_analisis | PRUEBA | Hausman | χ² = 4.100 | gl 8 | p-valor = 0.8480 | No distingue entre efecto fijo y aleatorio (referencial)
+2026-11-30 08:03:45 -0500 | 04_analisis | PRUEBA | Mundlak (robusta) | χ² = 35.105 | gl 4 | p-valor = 0.0000 | Corresponde el efecto fijo
+2026-11-30 08:03:45 -0500 | 04_analisis | PRUEBA | Wooldridge | F = 0.010 | gl (1, 19) | p-valor = 0.9216 | Sin evidencia de autocorrelación
+2026-11-30 08:03:45 -0500 | 04_analisis | PRUEBA | Wald modificada | χ² = 5156.786 | gl 20 | p-valor = 0.0000 | Hay heterocedasticidad: errores agrupados por emisora
+2026-11-30 08:03:45 -0500 | 04_analisis | SALIDA | salidas/tabla_4_pruebas_especificacion.csv | 5 filas | SHA-256 148747136ece9f0b30a61ee107d90fc14555ca24fca8cc8574410ab48b7b9bfb
+2026-11-30 08:03:45 -0500 | 04_analisis | FIN correcto | salida: tabla_4 | en salidas/ hay 5 tablas y 3 figuras
+2026-11-30 08:03:45 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:07:39 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:07:39 -0500 | 04_analisis | INICIO script 04 — análisis | salida: tabla_5
+2026-11-30 08:07:39 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 08:07:39 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 08:07:39 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 08:07:39 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 08:07:40 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:07:40 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:07:40 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 08:07:40 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:07:40 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 08:07:40 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 08:07:40 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 08:07:40 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 08:07:40 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 08:07:40 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 08:07:40 -0500 | 04_analisis | SALIDA | salidas/tabla_5_regresion_roa.csv | 17 filas | SHA-256 19fa0d3ff4d85a5fa6b4b39fea83488151e24a43d2250aa907604cf1f1f2853a
+2026-11-30 08:07:40 -0500 | 04_analisis | REGRESION | (1) Principal | tangibilidad_l1 | β = 0.0040 | EE = 0.0103 | p-valor = 0.6990 | IC 95 % [-0.0162, 0.0241]
+2026-11-30 08:07:40 -0500 | 04_analisis | ROBUSTEZ | tangibilidad_l1 | (2) Efectos de periodo | β = 0.0006 | p-valor = 0.9531 | robusto
+2026-11-30 08:07:40 -0500 | 04_analisis | ROBUSTEZ | tangibilidad_l1 | (3) Sin subsidiarias | β = -0.0271 | p-valor = 0.0037 | sensible: se reporta y se discute
+2026-11-30 08:07:40 -0500 | 04_analisis | REGRESION | (1) Principal | endeudamiento_fin_l1 | β = -0.0264 | EE = 0.0117 | p-valor = 0.0236 | IC 95 % [-0.0493, -0.0036]
+2026-11-30 08:07:40 -0500 | 04_analisis | ROBUSTEZ | endeudamiento_fin_l1 | (2) Efectos de periodo | β = -0.0269 | p-valor = 0.0287 | robusto
+2026-11-30 08:07:40 -0500 | 04_analisis | ROBUSTEZ | endeudamiento_fin_l1 | (3) Sin subsidiarias | β = -0.0300 | p-valor = 0.0134 | robusto
+2026-11-30 08:07:40 -0500 | 04_analisis | FIN correcto | salida: tabla_5 | en salidas/ hay 6 tablas y 3 figuras
+2026-11-30 08:07:40 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:13:15 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:13:15 -0500 | 04_analisis | INICIO script 04 — análisis | salida: tabla_5
+2026-11-30 08:13:15 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 08:13:15 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 08:13:15 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 08:13:15 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 08:13:15 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:13:15 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:13:15 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 08:13:15 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:13:15 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 08:13:15 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 08:13:15 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 08:13:15 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 08:13:15 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 08:13:15 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 08:13:15 -0500 | 04_analisis | SALIDA | salidas/tabla_5_regresion_roa.csv | 17 filas | SHA-256 160c9c8cd63fe0212891411d0f2887e499b7ae0e5c2fb7ca87c13e1051c5b673
+2026-11-30 08:13:15 -0500 | 04_analisis | REGRESION | (1) Principal | tangibilidad_l1 | β = 0.0040 | EE = 0.0103 | p-valor = 0.6990 | IC 95 % [-0.0162, 0.0241]
+2026-11-30 08:13:15 -0500 | 04_analisis | ROBUSTEZ | tangibilidad_l1 | (2) Efectos de periodo | β = 0.0006 | p-valor = 0.9531 | robusto
+2026-11-30 08:13:15 -0500 | 04_analisis | ROBUSTEZ | tangibilidad_l1 | (3) Sin subsidiarias | β = -0.0271 | p-valor = 0.0037 | sensible: se reporta y se discute
+2026-11-30 08:13:15 -0500 | 04_analisis | REGRESION | (1) Principal | endeudamiento_fin_l1 | β = -0.0264 | EE = 0.0117 | p-valor = 0.0236 | IC 95 % [-0.0493, -0.0036]
+2026-11-30 08:13:15 -0500 | 04_analisis | ROBUSTEZ | endeudamiento_fin_l1 | (2) Efectos de periodo | β = -0.0269 | p-valor = 0.0287 | robusto
+2026-11-30 08:13:15 -0500 | 04_analisis | ROBUSTEZ | endeudamiento_fin_l1 | (3) Sin subsidiarias | β = -0.0300 | p-valor = 0.0134 | robusto
+2026-11-30 08:13:15 -0500 | 04_analisis | FIN correcto | salida: tabla_5 | en salidas/ hay 6 tablas y 3 figuras
+2026-11-30 08:13:15 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:17:45 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:17:45 -0500 | 04_analisis | INICIO script 04 — análisis | salida: figura_4
+2026-11-30 08:17:45 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 08:17:45 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 08:17:45 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 08:17:45 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 08:17:45 -0500 | 04_analisis | SALIDA | salidas/figura_4_histograma_roa.png | SHA-256 43f65c30a2d3c7bea078e4bb1004fdd494ee13b0138223822989d7593a83ca2f
+2026-11-30 08:17:45 -0500 | 04_analisis | FIGURA 4 | ROA trimestral | N 1088 | mediana 1.19 % | trimestres con pérdida (ROA < 0): 149 (13.7 %)
+2026-11-30 08:17:45 -0500 | 04_analisis | FIGURA 4 | trimestres con pérdida por año | 2012 10 | 2013 12 | 2014 11 | 2015 9 | 2016 11 | 2017 7 | 2018 8 | 2019 13 | 2020 20 | 2021 10 | 2022 6 | 2023 11 | 2024 10 | 2025 11
+2026-11-30 08:17:45 -0500 | 04_analisis | FIN correcto | salida: figura_4 | en salidas/ hay 6 tablas y 4 figuras
+2026-11-30 08:17:45 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:25:46 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:25:46 -0500 | 04_analisis | INICIO script 04 — análisis | salida: figura_4
+2026-11-30 08:25:46 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 08:25:46 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 08:25:46 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 08:25:46 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 08:25:47 -0500 | 04_analisis | SALIDA | salidas/figura_4_histograma_roa.png | SHA-256 43f65c30a2d3c7bea078e4bb1004fdd494ee13b0138223822989d7593a83ca2f
+2026-11-30 08:25:47 -0500 | 04_analisis | FIGURA 4 | ROA trimestral | N 1088 | mediana 1.19 % | trimestres con pérdida (ROA < 0): 149 (13.7 %)
+2026-11-30 08:25:47 -0500 | 04_analisis | FIGURA 4 | trimestres con pérdida por año | 2012 10 | 2013 12 | 2014 11 | 2015 9 | 2016 11 | 2017 7 | 2018 8 | 2019 13 | 2020 20 | 2021 10 | 2022 6 | 2023 11 | 2024 10 | 2025 11
+2026-11-30 08:25:47 -0500 | 04_analisis | FIGURA 4 | trimestres con ROA entre 5 % y 10 %: 85 | CERVECERIA SAN JUAN S.A. 45 | UNION DE CERVECERIAS PERUANAS BACKUS Y JOHNSTON S.A.A. 38 | EMPRESA SIDERURGICA DEL PERU S.A.A. - SIDERPERU 2
+2026-11-30 08:25:47 -0500 | 04_analisis | FIN correcto | salida: figura_4 | en salidas/ hay 6 tablas y 4 figuras
+2026-11-30 08:25:47 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:27:12 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:27:12 -0500 | 04_analisis | INICIO script 04 — análisis | salida: figura_5
+2026-11-30 08:27:12 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 08:27:12 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 08:27:12 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 08:27:12 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 08:27:12 -0500 | 04_analisis | FIGURA 5 | roa_anual por año | mediana (p25 – p75) | 2012 5.79 (2.78 – 10.01) | 2013 4.89 (1.31 – 9.71) | 2014 3.89 (2.19 – 7.03) | 2015 3.32 (2.35 – 6.68) | 2016 3.69 (2.47 – 7.00) | 2017 5.28 (3.07 – 7.01) | 2018 4.99 (2.57 – 6.54) | 2019 3.98 (1.28 – 5.20) | 2020 1.82 (0.80 – 5.19) | 2021 5.67 (2.77 – 8.28) | 2022 4.71 (3.80 – 8.35) | 2023 4.52 (0.97 – 6.16) | 2024 3.83 (1.99 – 6.72) | 2025 5.15 (3.47 – 8.28)
+2026-11-30 08:27:12 -0500 | 04_analisis | FIGURA 5 | tendencia del ROA anual mediano: decreciente (pendiente -0.013 puntos porcentuales por año)
+2026-11-30 08:27:12 -0500 | 04_analisis | FIGURA 5 | tangibilidad por año | mediana (p25 – p75) | 2012 54.51 (44.32 – 62.03) | 2013 53.25 (43.36 – 63.46) | 2014 51.10 (44.05 – 57.82) | 2015 52.74 (41.35 – 57.37) | 2016 52.71 (43.12 – 61.51) | 2017 49.33 (35.55 – 63.20) | 2018 45.57 (32.56 – 61.56) | 2019 44.78 (28.37 – 61.66) | 2020 44.35 (26.32 – 60.56) | 2021 42.22 (21.93 – 59.35) | 2022 39.14 (17.97 – 58.02) | 2023 40.00 (19.57 – 59.63) | 2024 40.19 (16.62 – 60.94) | 2025 32.22 (15.75 – 58.22)
+2026-11-30 08:27:12 -0500 | 04_analisis | FIGURA 5 | endeudamiento_fin por año | mediana (p25 – p75) | 2012 15.33 (10.30 – 27.48) | 2013 16.28 (11.64 – 29.77) | 2014 20.43 (11.70 – 31.89) | 2015 22.81 (12.24 – 28.61) | 2016 22.04 (10.89 – 27.66) | 2017 15.43 (4.31 – 29.97) | 2018 16.98 (3.59 – 27.82) | 2019 16.60 (3.30 – 29.83) | 2020 13.43 (3.83 – 27.86) | 2021 16.93 (4.37 – 31.34) | 2022 12.73 (4.44 – 30.32) | 2023 17.30 (3.54 – 30.70) | 2024 13.25 (0.10 – 33.94) | 2025 10.26 (0.20 – 31.30)
+2026-11-30 08:27:13 -0500 | 04_analisis | SALIDA | salidas/figura_5_paneles_por_anio.png | SHA-256 cc18a200b82e1a3ed1c9604dfd5209cfa8d7cc1d06e3059fb93762f940ae6871
+2026-11-30 08:27:13 -0500 | 04_analisis | FIGURA 5 | emisora-años con los 4 trimestres: 272
+2026-11-30 08:27:13 -0500 | 04_analisis | FIN correcto | salida: figura_5 | en salidas/ hay 6 tablas y 5 figuras
+2026-11-30 08:27:13 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:39:10 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:39:10 -0500 | 04_analisis | INICIO script 04 — análisis | salida: figura_6
+2026-11-30 08:39:10 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 08:39:10 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 08:39:10 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 08:39:10 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 08:39:10 -0500 | 04_analisis | SALIDA | salidas/figura_6_ventas_pbi.png | SHA-256 329b826e0873887c7c4fd6f03a2e3e3ef7bdb046ac5e9d330d0576209a6c26d0
+2026-11-30 08:39:10 -0500 | 04_analisis | FIGURA 6 | mediana del crecimiento real de las ventas por año (%) | 2012 1.30 | 2013 2.13 | 2014 1.33 | 2015 0.90 | 2016 -1.56 | 2017 2.91 | 2018 2.96 | 2019 -1.82 | 2020 -6.71 | 2021 29.70 | 2022 1.28 | 2023 -12.58 | 2024 -2.24 | 2025 2.64
+2026-11-30 08:39:10 -0500 | 04_analisis | FIN correcto | salida: figura_6 | en salidas/ hay 6 tablas y 6 figuras
+2026-11-30 08:39:10 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:43:25 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:43:25 -0500 | 04_analisis | INICIO script 04 — análisis | salida: figura_7
+2026-11-30 08:43:25 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 08:43:25 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 08:43:25 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 08:43:25 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 08:43:25 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:43:25 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:43:26 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 08:43:26 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:43:26 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 08:43:26 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 08:43:26 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 08:43:26 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 08:43:26 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 08:43:26 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 08:43:26 -0500 | 04_analisis | FIGURA 7 | tangibilidad_l1 | pendiente 0.003975 | β de la columna (1) 0.003975 | diferencia 0.0e+00
+2026-11-30 08:43:26 -0500 | 04_analisis | FIGURA 7 | endeudamiento_fin_l1 | pendiente -0.026443 | β de la columna (1) -0.026443 | diferencia 2.8e-17
+2026-11-30 08:43:26 -0500 | 04_analisis | FIGURA 7 | crec_ventas | pendiente 0.011195 | β de la columna (1) 0.011195 | diferencia 3.5e-18
+2026-11-30 08:43:26 -0500 | 04_analisis | FIGURA 7 | ln_activos_l1 | pendiente -1.692553 | β de la columna (1) -1.692553 | diferencia 1.3e-15
+2026-11-30 08:43:26 -0500 | 04_analisis | FIGURA 7 | pbi_manuf_var | pendiente -0.005338 | β de la columna (1) -0.005338 | diferencia 2.6e-18
+2026-11-30 08:43:27 -0500 | 04_analisis | SALIDA | salidas/figura_7_regresion_parcial.png | SHA-256 440b9a8c78433fbd2aeb384c0ccb195b8a52a0cd2ed41a425f321c225aba7cdf
+2026-11-30 08:43:27 -0500 | 04_analisis | FIN correcto | salida: figura_7 | en salidas/ hay 6 tablas y 7 figuras
+2026-11-30 08:43:27 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:47:54 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:47:54 -0500 | 04_analisis | INICIO script 04 — análisis | salida: niif16
+2026-11-30 08:47:54 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 08:47:54 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 08:47:54 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 08:47:55 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 08:47:55 -0500 | 04_analisis | NIIF 16 | mediana del endeudamiento financiero (%) | 2012-2018: 19.73 | 2019-2025: 15.98
+2026-11-30 08:47:55 -0500 | 04_analisis | FIN correcto | salida: niif16 | en salidas/ hay 6 tablas y 7 figuras
+2026-11-30 08:47:55 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:50:04 -0500 | 04_analisis | ======================================================================
+2026-11-30 08:50:04 -0500 | 04_analisis | INICIO script 04 — análisis | salida: tabla_A2
+2026-11-30 08:50:04 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 08:50:04 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 08:50:04 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 08:50:04 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 08:50:04 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:50:04 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:50:04 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 08:50:04 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 08:50:04 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 08:50:04 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 08:50:04 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 08:50:04 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 08:50:04 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 08:50:04 -0500 | 04_analisis | SALIDA | salidas/tabla_A2_vif.csv | 5 filas | SHA-256 fee7df3064169d3bb211995df334c97388f41daa27c797c8eb1b0fcd69e3f800
+2026-11-30 08:50:04 -0500 | 04_analisis | VIF | tangibilidad_l1 1.01 | endeudamiento_fin_l1 1.01 | crec_ventas 1.74 | ln_activos_l1 1.04 | pbi_manuf_var 1.72 | mayores que 10: ninguno
+2026-11-30 08:50:04 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 08:50:04 -0500 | 04_analisis | FIN correcto | salida: tabla_A2 | en salidas/ hay 7 tablas y 7 figuras
+2026-11-30 08:50:04 -0500 | 04_analisis | ======================================================================
+2026-11-30 09:03:58 -0500 | 04_analisis | ======================================================================
+2026-11-30 09:03:58 -0500 | 04_analisis | INICIO script 04 — análisis | salida: todas
+2026-11-30 09:03:58 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 09:03:58 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 09:03:58 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 09:03:58 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 09:03:58 -0500 | 04_analisis | SALIDA | salidas/tabla_1_estadisticos_grados.csv | 4 filas | SHA-256 4af7edf035ceb86f15372f2c99ad4f92599e0721dc8d3a9868a5906c5f3bdc12
+2026-11-30 09:03:58 -0500 | 04_analisis | TABLA 1 | GAO (veces): N 945, mediana 2.16, media 9.34 | GAF (veces): N 928, mediana 1.19, media 3.51 | GAT (veces): N 908, mediana 2.61, media 24.58 | Parte operativa del GAT (%): N 908, mediana 74.7, media —
+2026-11-30 09:03:58 -0500 | 04_analisis | SALIDA | salidas/tabla_2_causas_no_validos.csv | 10 filas | SHA-256 798c443c887e3e62c1e12ecf62f0abd74406905ba37fd7b91f8747a9828bca25
+2026-11-30 09:03:58 -0500 | 04_analisis | FIGURA 1 | mediana del GAO por año | 2012 2.06 | 2013 2.04 | 2014 2.20 | 2015 2.20 | 2016 2.22 | 2017 2.26 | 2018 2.03 | 2019 2.12 | 2020 2.23 | 2021 1.99 | 2022 2.11 | 2023 2.31 | 2024 2.15 | 2025 2.40
+2026-11-30 09:03:58 -0500 | 04_analisis | FIGURA 1 | mediana del GAF por año | 2012 1.10 | 2013 1.14 | 2014 1.12 | 2015 1.19 | 2016 1.24 | 2017 1.21 | 2018 1.21 | 2019 1.22 | 2020 1.16 | 2021 1.08 | 2022 1.22 | 2023 1.36 | 2024 1.34 | 2025 1.28
+2026-11-30 09:03:58 -0500 | 04_analisis | FIGURA 1 | mediana del GAT por año | 2012 2.28 | 2013 2.13 | 2014 2.30 | 2015 2.49 | 2016 2.74 | 2017 2.85 | 2018 2.49 | 2019 2.67 | 2020 2.60 | 2021 2.36 | 2022 2.61 | 2023 3.73 | 2024 3.17 | 2025 3.52
+2026-11-30 09:03:58 -0500 | 04_analisis | SALIDA | salidas/figura_1_grados_por_anio.png | SHA-256 55a2bd37b2c47ad32af57c0b6f5191a6df643b3c98b69d8a27f441717738fe34
+2026-11-30 09:03:59 -0500 | 04_analisis | SALIDA | salidas/figura_2_validez_por_causa.png | SHA-256 3448a927dd8b687a849ffc15bf0d3f6c359c6dde44a322cf91bcd8100d988e89
+2026-11-30 09:03:59 -0500 | 04_analisis | FIGURA 2 | Válido por año | 2012 66 | 2013 65 | 2014 71 | 2015 68 | 2016 72 | 2017 73 | 2018 68 | 2019 64 | 2020 56 | 2021 70 | 2022 63 | 2023 51 | 2024 60 | 2025 61
+2026-11-30 09:03:59 -0500 | 04_analisis | FIGURA 2 | Pérdida operativa por año | 2012 10 | 2013 6 | 2014 8 | 2015 6 | 2016 5 | 2017 5 | 2018 7 | 2019 14 | 2020 17 | 2021 5 | 2022 4 | 2023 14 | 2024 12 | 2025 8
+2026-11-30 09:03:59 -0500 | 04_analisis | FIGURA 2 | UO no cubre el gasto financiero por año | 2012 3 | 2013 4 | 2014 1 | 2015 3 | 2016 2 | 2017 0 | 2018 2 | 2019 1 | 2020 6 | 2021 3 | 2022 3 | 2023 4 | 2024 0 | 2025 1
+2026-11-30 09:03:59 -0500 | 04_analisis | FIGURA 2 | GAO menor que 1 por año | 2012 0 | 2013 2 | 2014 0 | 2015 3 | 2016 1 | 2017 2 | 2018 3 | 2019 1 | 2020 1 | 2021 2 | 2022 0 | 2023 3 | 2024 0 | 2025 2
+2026-11-30 09:03:59 -0500 | 04_analisis | FIGURA 2 | Gasto financiero positivo por año | 2012 1 | 2013 3 | 2014 0 | 2015 0 | 2016 0 | 2017 0 | 2018 0 | 2019 0 | 2020 0 | 2021 0 | 2022 2 | 2023 0 | 2024 0 | 2025 0
+2026-11-30 09:03:59 -0500 | 04_analisis | FIGURA 2 | emisoras con al menos un trimestre de pérdida operativa por año | 2012 5 de 20 | 2013 3 de 20 | 2014 3 de 20 | 2015 4 de 20 | 2016 3 de 20 | 2017 2 de 20 | 2018 5 de 20 | 2019 9 de 20 | 2020 14 de 20 | 2021 3 de 20 | 2022 4 de 18 | 2023 7 de 18 | 2024 6 de 18 | 2025 6 de 18
+2026-11-30 09:03:59 -0500 | 04_analisis | SALIDA | salidas/figura_3_gao_pbi.png | SHA-256 eba564615c151a51bc08cae7bb41e6ae81462b2449fe619b61e0084a9aeefa99
+2026-11-30 09:03:59 -0500 | 04_analisis | FIGURA 3 | variación promedio del PBI manufacturero por año (%) | 2012 -0.58 | 2013 3.60 | 2014 -1.48 | 2015 -2.50 | 2016 -1.60 | 2017 -0.88 | 2018 3.33 | 2019 1.10 | 2020 -16.92 | 2021 32.70 | 2022 2.39 | 2023 -7.93 | 2024 3.28 | 2025 2.05
+2026-11-30 09:03:59 -0500 | 04_analisis | SPEARMAN | tangibilidad y gao | rho = 0.124 | p-valor = 0.0001 | N = 945
+2026-11-30 09:03:59 -0500 | 04_analisis | SPEARMAN | endeudamiento_fin y gaf | rho = 0.561 | p-valor = 0.0000 | N = 928
+2026-11-30 09:03:59 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:03:59 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:03:59 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 09:04:00 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:00 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 09:04:00 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 09:04:00 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 09:04:00 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 09:04:00 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 09:04:00 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 09:04:00 -0500 | 04_analisis | SALIDA | salidas/tabla_3_estadisticos_modelo.csv | 6 filas | SHA-256 606a64eead982303c65cd7e7cc714d19999eef56abd4eeaa01ad27bcec76cd39
+2026-11-30 09:04:00 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:00 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:00 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 09:04:00 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:00 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 09:04:00 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 09:04:00 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 09:04:00 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 09:04:00 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 09:04:00 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 09:04:00 -0500 | 04_analisis | PRUEBA | F de efectos fijos | F = 62.685 | gl (19, 1020) | p-valor = 0.0000 | Se requiere efecto fijo de emisora
+2026-11-30 09:04:01 -0500 | 04_analisis | PRUEBA | Hausman | χ² = 4.100 | gl 8 | p-valor = 0.8480 | No distingue entre efecto fijo y aleatorio (referencial)
+2026-11-30 09:04:01 -0500 | 04_analisis | PRUEBA | Mundlak (robusta) | χ² = 35.105 | gl 4 | p-valor = 0.0000 | Corresponde el efecto fijo
+2026-11-30 09:04:01 -0500 | 04_analisis | PRUEBA | Wooldridge | F = 0.010 | gl (1, 19) | p-valor = 0.9216 | Sin evidencia de autocorrelación
+2026-11-30 09:04:01 -0500 | 04_analisis | PRUEBA | Wald modificada | χ² = 5156.786 | gl 20 | p-valor = 0.0000 | Hay heterocedasticidad: errores agrupados por emisora
+2026-11-30 09:04:01 -0500 | 04_analisis | SALIDA | salidas/tabla_4_pruebas_especificacion.csv | 5 filas | SHA-256 148747136ece9f0b30a61ee107d90fc14555ca24fca8cc8574410ab48b7b9bfb
+2026-11-30 09:04:01 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:01 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:01 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 09:04:01 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:01 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 09:04:01 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 09:04:01 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 09:04:01 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 09:04:01 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 09:04:01 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 09:04:02 -0500 | 04_analisis | SALIDA | salidas/tabla_5_regresion_roa.csv | 17 filas | SHA-256 873848bd04653f2bf9f91039a99c3010639c294c5c3c529a4562d3f0e6ffd2fd
+2026-11-30 09:04:02 -0500 | 04_analisis | REGRESION | (1) Principal | tangibilidad_l1 | β = 0.0040 | EE = 0.0103 | p-valor = 0.6990 | IC 95 % [-0.0162, 0.0241]
+2026-11-30 09:04:02 -0500 | 04_analisis | ROBUSTEZ | tangibilidad_l1 | (2) Efectos de periodo | β = 0.0006 | p-valor = 0.9531 | robusto
+2026-11-30 09:04:02 -0500 | 04_analisis | ROBUSTEZ | tangibilidad_l1 | (3) Sin subsidiarias | β = -0.0271 | p-valor = 0.0037 | sensible: se reporta y se discute
+2026-11-30 09:04:02 -0500 | 04_analisis | REGRESION | (1) Principal | endeudamiento_fin_l1 | β = -0.0264 | EE = 0.0117 | p-valor = 0.0236 | IC 95 % [-0.0493, -0.0036]
+2026-11-30 09:04:02 -0500 | 04_analisis | ROBUSTEZ | endeudamiento_fin_l1 | (2) Efectos de periodo | β = -0.0269 | p-valor = 0.0287 | robusto
+2026-11-30 09:04:02 -0500 | 04_analisis | ROBUSTEZ | endeudamiento_fin_l1 | (3) Sin subsidiarias | β = -0.0300 | p-valor = 0.0134 | robusto
+2026-11-30 09:04:02 -0500 | 04_analisis | SALIDA | salidas/figura_4_histograma_roa.png | SHA-256 43f65c30a2d3c7bea078e4bb1004fdd494ee13b0138223822989d7593a83ca2f
+2026-11-30 09:04:02 -0500 | 04_analisis | FIGURA 4 | ROA trimestral | N 1088 | mediana 1.19 % | trimestres con pérdida (ROA < 0): 149 (13.7 %)
+2026-11-30 09:04:02 -0500 | 04_analisis | FIGURA 4 | trimestres con pérdida por año | 2012 10 | 2013 12 | 2014 11 | 2015 9 | 2016 11 | 2017 7 | 2018 8 | 2019 13 | 2020 20 | 2021 10 | 2022 6 | 2023 11 | 2024 10 | 2025 11
+2026-11-30 09:04:02 -0500 | 04_analisis | FIGURA 4 | trimestres con ROA entre 5 % y 10 %: 85 | CERVECERIA SAN JUAN S.A. 45 | UNION DE CERVECERIAS PERUANAS BACKUS Y JOHNSTON S.A.A. 38 | EMPRESA SIDERURGICA DEL PERU S.A.A. - SIDERPERU 2
+2026-11-30 09:04:02 -0500 | 04_analisis | FIGURA 5 | roa_anual por año | mediana (p25 – p75) | 2012 5.79 (2.78 – 10.01) | 2013 4.89 (1.31 – 9.71) | 2014 3.89 (2.19 – 7.03) | 2015 3.32 (2.35 – 6.68) | 2016 3.69 (2.47 – 7.00) | 2017 5.28 (3.07 – 7.01) | 2018 4.99 (2.57 – 6.54) | 2019 3.98 (1.28 – 5.20) | 2020 1.82 (0.80 – 5.19) | 2021 5.67 (2.77 – 8.28) | 2022 4.71 (3.80 – 8.35) | 2023 4.52 (0.97 – 6.16) | 2024 3.83 (1.99 – 6.72) | 2025 5.15 (3.47 – 8.28)
+2026-11-30 09:04:02 -0500 | 04_analisis | FIGURA 5 | tendencia del ROA anual mediano: decreciente (pendiente -0.013 puntos porcentuales por año)
+2026-11-30 09:04:02 -0500 | 04_analisis | FIGURA 5 | tangibilidad por año | mediana (p25 – p75) | 2012 54.51 (44.32 – 62.03) | 2013 53.25 (43.36 – 63.46) | 2014 51.10 (44.05 – 57.82) | 2015 52.74 (41.35 – 57.37) | 2016 52.71 (43.12 – 61.51) | 2017 49.33 (35.55 – 63.20) | 2018 45.57 (32.56 – 61.56) | 2019 44.78 (28.37 – 61.66) | 2020 44.35 (26.32 – 60.56) | 2021 42.22 (21.93 – 59.35) | 2022 39.14 (17.97 – 58.02) | 2023 40.00 (19.57 – 59.63) | 2024 40.19 (16.62 – 60.94) | 2025 32.22 (15.75 – 58.22)
+2026-11-30 09:04:02 -0500 | 04_analisis | FIGURA 5 | endeudamiento_fin por año | mediana (p25 – p75) | 2012 15.33 (10.30 – 27.48) | 2013 16.28 (11.64 – 29.77) | 2014 20.43 (11.70 – 31.89) | 2015 22.81 (12.24 – 28.61) | 2016 22.04 (10.89 – 27.66) | 2017 15.43 (4.31 – 29.97) | 2018 16.98 (3.59 – 27.82) | 2019 16.60 (3.30 – 29.83) | 2020 13.43 (3.83 – 27.86) | 2021 16.93 (4.37 – 31.34) | 2022 12.73 (4.44 – 30.32) | 2023 17.30 (3.54 – 30.70) | 2024 13.25 (0.10 – 33.94) | 2025 10.26 (0.20 – 31.30)
+2026-11-30 09:04:03 -0500 | 04_analisis | SALIDA | salidas/figura_5_paneles_por_anio.png | SHA-256 cc18a200b82e1a3ed1c9604dfd5209cfa8d7cc1d06e3059fb93762f940ae6871
+2026-11-30 09:04:03 -0500 | 04_analisis | FIGURA 5 | emisora-años con los 4 trimestres: 272
+2026-11-30 09:04:03 -0500 | 04_analisis | SALIDA | salidas/figura_6_ventas_pbi.png | SHA-256 329b826e0873887c7c4fd6f03a2e3e3ef7bdb046ac5e9d330d0576209a6c26d0
+2026-11-30 09:04:03 -0500 | 04_analisis | FIGURA 6 | mediana del crecimiento real de las ventas por año (%) | 2012 1.30 | 2013 2.13 | 2014 1.33 | 2015 0.90 | 2016 -1.56 | 2017 2.91 | 2018 2.96 | 2019 -1.82 | 2020 -6.71 | 2021 29.70 | 2022 1.28 | 2023 -12.58 | 2024 -2.24 | 2025 2.64
+2026-11-30 09:04:03 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:03 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:03 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 09:04:03 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:03 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 09:04:03 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 09:04:03 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 09:04:03 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 09:04:03 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 09:04:03 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 09:04:04 -0500 | 04_analisis | FIGURA 7 | tangibilidad_l1 | pendiente 0.003975 | β de la columna (1) 0.003975 | diferencia 0.0e+00
+2026-11-30 09:04:04 -0500 | 04_analisis | FIGURA 7 | endeudamiento_fin_l1 | pendiente -0.026443 | β de la columna (1) -0.026443 | diferencia 2.8e-17
+2026-11-30 09:04:04 -0500 | 04_analisis | FIGURA 7 | crec_ventas | pendiente 0.011195 | β de la columna (1) 0.011195 | diferencia 3.5e-18
+2026-11-30 09:04:04 -0500 | 04_analisis | FIGURA 7 | ln_activos_l1 | pendiente -1.692553 | β de la columna (1) -1.692553 | diferencia 1.3e-15
+2026-11-30 09:04:04 -0500 | 04_analisis | FIGURA 7 | pbi_manuf_var | pendiente -0.005338 | β de la columna (1) -0.005338 | diferencia 2.6e-18
+2026-11-30 09:04:04 -0500 | 04_analisis | SALIDA | salidas/figura_7_regresion_parcial.png | SHA-256 ed73359a4952a760b6803c308fea4687431d528c6ecf5e25da0f1179d4173929
+2026-11-30 09:04:04 -0500 | 04_analisis | NIIF 16 | mediana del endeudamiento financiero (%) | 2012-2018: 19.73 | 2019-2025: 15.98
+2026-11-30 09:04:04 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:04 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:05 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 09:04:05 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:05 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 09:04:05 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 09:04:05 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 09:04:05 -0500 | 04_analisis | SALIDA | salidas/tabla_A1_raiz_unitaria.csv | 7 filas | SHA-256 48d0865eabe53084489a83df4517c469c241ae9d2754badd176e825dd0538243
+2026-11-30 09:04:05 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 09:04:05 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 09:04:05 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 09:04:05 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:05 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:05 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 09:04:05 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:05 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 09:04:05 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 09:04:06 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 09:04:06 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 09:04:06 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 09:04:06 -0500 | 04_analisis | SALIDA | salidas/tabla_A2_vif.csv | 5 filas | SHA-256 76b6d6b7f8404ed993cc9727e93dfa3abdf1ca8a8829b58b57dd83f310c6c07a
+2026-11-30 09:04:06 -0500 | 04_analisis | VIF | tangibilidad_l1 1.01 | endeudamiento_fin_l1 1.01 | crec_ventas 1.74 | ln_activos_l1 1.04 | pbi_manuf_var 1.72 | mayores que 10: ninguno
+2026-11-30 09:04:06 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 09:04:06 -0500 | 04_analisis | FIN correcto | salida: todas | en salidas/ hay 7 tablas y 7 figuras
+2026-11-30 09:04:06 -0500 | 04_analisis | ======================================================================
+2026-11-30 09:04:22 -0500 | 04_analisis | ======================================================================
+2026-11-30 09:04:22 -0500 | 04_analisis | INICIO script 04 — análisis | salida: todas
+2026-11-30 09:04:22 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 09:04:22 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 09:04:22 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 09:04:22 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 09:04:22 -0500 | 04_analisis | SALIDA | salidas/tabla_1_estadisticos_grados.csv | 4 filas | SHA-256 4af7edf035ceb86f15372f2c99ad4f92599e0721dc8d3a9868a5906c5f3bdc12
+2026-11-30 09:04:22 -0500 | 04_analisis | TABLA 1 | GAO (veces): N 945, mediana 2.16, media 9.34 | GAF (veces): N 928, mediana 1.19, media 3.51 | GAT (veces): N 908, mediana 2.61, media 24.58 | Parte operativa del GAT (%): N 908, mediana 74.7, media —
+2026-11-30 09:04:22 -0500 | 04_analisis | SALIDA | salidas/tabla_2_causas_no_validos.csv | 10 filas | SHA-256 798c443c887e3e62c1e12ecf62f0abd74406905ba37fd7b91f8747a9828bca25
+2026-11-30 09:04:22 -0500 | 04_analisis | FIGURA 1 | mediana del GAO por año | 2012 2.06 | 2013 2.04 | 2014 2.20 | 2015 2.20 | 2016 2.22 | 2017 2.26 | 2018 2.03 | 2019 2.12 | 2020 2.23 | 2021 1.99 | 2022 2.11 | 2023 2.31 | 2024 2.15 | 2025 2.40
+2026-11-30 09:04:22 -0500 | 04_analisis | FIGURA 1 | mediana del GAF por año | 2012 1.10 | 2013 1.14 | 2014 1.12 | 2015 1.19 | 2016 1.24 | 2017 1.21 | 2018 1.21 | 2019 1.22 | 2020 1.16 | 2021 1.08 | 2022 1.22 | 2023 1.36 | 2024 1.34 | 2025 1.28
+2026-11-30 09:04:22 -0500 | 04_analisis | FIGURA 1 | mediana del GAT por año | 2012 2.28 | 2013 2.13 | 2014 2.30 | 2015 2.49 | 2016 2.74 | 2017 2.85 | 2018 2.49 | 2019 2.67 | 2020 2.60 | 2021 2.36 | 2022 2.61 | 2023 3.73 | 2024 3.17 | 2025 3.52
+2026-11-30 09:04:23 -0500 | 04_analisis | SALIDA | salidas/figura_1_grados_por_anio.png | SHA-256 55a2bd37b2c47ad32af57c0b6f5191a6df643b3c98b69d8a27f441717738fe34
+2026-11-30 09:04:23 -0500 | 04_analisis | SALIDA | salidas/figura_2_validez_por_causa.png | SHA-256 3448a927dd8b687a849ffc15bf0d3f6c359c6dde44a322cf91bcd8100d988e89
+2026-11-30 09:04:23 -0500 | 04_analisis | FIGURA 2 | Válido por año | 2012 66 | 2013 65 | 2014 71 | 2015 68 | 2016 72 | 2017 73 | 2018 68 | 2019 64 | 2020 56 | 2021 70 | 2022 63 | 2023 51 | 2024 60 | 2025 61
+2026-11-30 09:04:23 -0500 | 04_analisis | FIGURA 2 | Pérdida operativa por año | 2012 10 | 2013 6 | 2014 8 | 2015 6 | 2016 5 | 2017 5 | 2018 7 | 2019 14 | 2020 17 | 2021 5 | 2022 4 | 2023 14 | 2024 12 | 2025 8
+2026-11-30 09:04:23 -0500 | 04_analisis | FIGURA 2 | UO no cubre el gasto financiero por año | 2012 3 | 2013 4 | 2014 1 | 2015 3 | 2016 2 | 2017 0 | 2018 2 | 2019 1 | 2020 6 | 2021 3 | 2022 3 | 2023 4 | 2024 0 | 2025 1
+2026-11-30 09:04:23 -0500 | 04_analisis | FIGURA 2 | GAO menor que 1 por año | 2012 0 | 2013 2 | 2014 0 | 2015 3 | 2016 1 | 2017 2 | 2018 3 | 2019 1 | 2020 1 | 2021 2 | 2022 0 | 2023 3 | 2024 0 | 2025 2
+2026-11-30 09:04:23 -0500 | 04_analisis | FIGURA 2 | Gasto financiero positivo por año | 2012 1 | 2013 3 | 2014 0 | 2015 0 | 2016 0 | 2017 0 | 2018 0 | 2019 0 | 2020 0 | 2021 0 | 2022 2 | 2023 0 | 2024 0 | 2025 0
+2026-11-30 09:04:23 -0500 | 04_analisis | FIGURA 2 | emisoras con al menos un trimestre de pérdida operativa por año | 2012 5 de 20 | 2013 3 de 20 | 2014 3 de 20 | 2015 4 de 20 | 2016 3 de 20 | 2017 2 de 20 | 2018 5 de 20 | 2019 9 de 20 | 2020 14 de 20 | 2021 3 de 20 | 2022 4 de 18 | 2023 7 de 18 | 2024 6 de 18 | 2025 6 de 18
+2026-11-30 09:04:23 -0500 | 04_analisis | SALIDA | salidas/figura_3_gao_pbi.png | SHA-256 eba564615c151a51bc08cae7bb41e6ae81462b2449fe619b61e0084a9aeefa99
+2026-11-30 09:04:23 -0500 | 04_analisis | FIGURA 3 | variación promedio del PBI manufacturero por año (%) | 2012 -0.58 | 2013 3.60 | 2014 -1.48 | 2015 -2.50 | 2016 -1.60 | 2017 -0.88 | 2018 3.33 | 2019 1.10 | 2020 -16.92 | 2021 32.70 | 2022 2.39 | 2023 -7.93 | 2024 3.28 | 2025 2.05
+2026-11-30 09:04:23 -0500 | 04_analisis | SPEARMAN | tangibilidad y gao | rho = 0.124 | p-valor = 0.0001 | N = 945
+2026-11-30 09:04:23 -0500 | 04_analisis | SPEARMAN | endeudamiento_fin y gaf | rho = 0.561 | p-valor = 0.0000 | N = 928
+2026-11-30 09:04:24 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:24 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:24 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 09:04:24 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:24 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 09:04:24 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 09:04:24 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 09:04:24 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 09:04:24 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 09:04:24 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 09:04:24 -0500 | 04_analisis | SALIDA | salidas/tabla_3_estadisticos_modelo.csv | 6 filas | SHA-256 606a64eead982303c65cd7e7cc714d19999eef56abd4eeaa01ad27bcec76cd39
+2026-11-30 09:04:24 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:24 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:24 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 09:04:24 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:04:25 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 09:04:25 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 09:04:25 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 09:04:25 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 09:04:25 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 09:04:25 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 09:04:25 -0500 | 04_analisis | PRUEBA | F de efectos fijos | F = 62.685 | gl (19, 1020) | p-valor = 0.0000 | Se requiere efecto fijo de emisora
+2026-11-30 09:04:25 -0500 | 04_analisis | PRUEBA | Hausman | χ² = 4.100 | gl 8 | p-valor = 0.8480 | No distingue entre efecto fijo y aleatorio (referencial)
+2026-11-30 09:04:25 -0500 | 04_analisis | PRUEBA | Mundlak (robusta) | χ² = 35.105 | gl 4 | p-valor = 0.0000 | Corresponde el efecto fijo
+2026-11-30 09:04:25 -0500 | 04_analisis | PRUEBA | Wooldridge | F = 0.010 | gl (1, 19) | p-valor = 0.9216 | Sin evidencia de autocorrelación
+2026-11-30 09:04:25 -0500 | 04_analisis | PRUEBA | Wald modificada | χ² = 5156.786 | gl 20 | p-valor = 0.0000 | Hay heterocedasticidad: errores agrupados por emisora
+2026-11-30 09:04:25 -0500 | 04_analisis | SALIDA | salidas/tabla_4_pruebas_especificacion.csv | 5 filas | SHA-256 148747136ece9f0b30a61ee107d90fc14555ca24fca8cc8574410ab48b7b9bfb
+2026-11-30 09:10:30 -0500 | 04_analisis | ======================================================================
+2026-11-30 09:10:30 -0500 | 04_analisis | INICIO script 04 — análisis | salida: todas
+2026-11-30 09:10:30 -0500 | 04_analisis | Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+2026-11-30 09:10:30 -0500 | 04_analisis | Encabezado de 4 líneas verificado (fecha de extracción 2026-11-28)
+2026-11-30 09:10:30 -0500 | 04_analisis | Base procesada leída | datos_procesados/datos_procesados_2024200498D.csv | 1088 filas × 29 columnas | 20 emisoras | SHA-256 b760bcf8bd4f2d79bbb26528fb01ff23470dad7e40b3ae3a995661b1a344ec65
+2026-11-30 09:10:30 -0500 | 04_analisis | Panel preparado | muestra común (GAO y GAF válidos): 908 filas | filas con los rezagos completos: 1068
+2026-11-30 09:10:30 -0500 | 04_analisis | SALIDA | salidas/tabla_1_estadisticos_grados.csv | 4 filas | SHA-256 4af7edf035ceb86f15372f2c99ad4f92599e0721dc8d3a9868a5906c5f3bdc12
+2026-11-30 09:10:30 -0500 | 04_analisis | TABLA 1 | GAO (veces): N 945, mediana 2.16, media 9.34 | GAF (veces): N 928, mediana 1.19, media 3.51 | GAT (veces): N 908, mediana 2.61, media 24.58 | Parte operativa del GAT (%): N 908, mediana 74.7, media —
+2026-11-30 09:10:30 -0500 | 04_analisis | SALIDA | salidas/tabla_2_causas_no_validos.csv | 10 filas | SHA-256 798c443c887e3e62c1e12ecf62f0abd74406905ba37fd7b91f8747a9828bca25
+2026-11-30 09:10:30 -0500 | 04_analisis | FIGURA 1 | mediana del GAO por año | 2012 2.06 | 2013 2.04 | 2014 2.20 | 2015 2.20 | 2016 2.22 | 2017 2.26 | 2018 2.03 | 2019 2.12 | 2020 2.23 | 2021 1.99 | 2022 2.11 | 2023 2.31 | 2024 2.15 | 2025 2.40
+2026-11-30 09:10:30 -0500 | 04_analisis | FIGURA 1 | mediana del GAF por año | 2012 1.10 | 2013 1.14 | 2014 1.12 | 2015 1.19 | 2016 1.24 | 2017 1.21 | 2018 1.21 | 2019 1.22 | 2020 1.16 | 2021 1.08 | 2022 1.22 | 2023 1.36 | 2024 1.34 | 2025 1.28
+2026-11-30 09:10:30 -0500 | 04_analisis | FIGURA 1 | mediana del GAT por año | 2012 2.28 | 2013 2.13 | 2014 2.30 | 2015 2.49 | 2016 2.74 | 2017 2.85 | 2018 2.49 | 2019 2.67 | 2020 2.60 | 2021 2.36 | 2022 2.61 | 2023 3.73 | 2024 3.17 | 2025 3.52
+2026-11-30 09:10:30 -0500 | 04_analisis | SALIDA | salidas/figura_1_grados_por_anio.png | SHA-256 55a2bd37b2c47ad32af57c0b6f5191a6df643b3c98b69d8a27f441717738fe34
+2026-11-30 09:10:31 -0500 | 04_analisis | SALIDA | salidas/figura_2_validez_por_causa.png | SHA-256 3448a927dd8b687a849ffc15bf0d3f6c359c6dde44a322cf91bcd8100d988e89
+2026-11-30 09:10:31 -0500 | 04_analisis | FIGURA 2 | Válido por año | 2012 66 | 2013 65 | 2014 71 | 2015 68 | 2016 72 | 2017 73 | 2018 68 | 2019 64 | 2020 56 | 2021 70 | 2022 63 | 2023 51 | 2024 60 | 2025 61
+2026-11-30 09:10:31 -0500 | 04_analisis | FIGURA 2 | Pérdida operativa por año | 2012 10 | 2013 6 | 2014 8 | 2015 6 | 2016 5 | 2017 5 | 2018 7 | 2019 14 | 2020 17 | 2021 5 | 2022 4 | 2023 14 | 2024 12 | 2025 8
+2026-11-30 09:10:31 -0500 | 04_analisis | FIGURA 2 | UO no cubre el gasto financiero por año | 2012 3 | 2013 4 | 2014 1 | 2015 3 | 2016 2 | 2017 0 | 2018 2 | 2019 1 | 2020 6 | 2021 3 | 2022 3 | 2023 4 | 2024 0 | 2025 1
+2026-11-30 09:10:31 -0500 | 04_analisis | FIGURA 2 | GAO menor que 1 por año | 2012 0 | 2013 2 | 2014 0 | 2015 3 | 2016 1 | 2017 2 | 2018 3 | 2019 1 | 2020 1 | 2021 2 | 2022 0 | 2023 3 | 2024 0 | 2025 2
+2026-11-30 09:10:31 -0500 | 04_analisis | FIGURA 2 | Gasto financiero positivo por año | 2012 1 | 2013 3 | 2014 0 | 2015 0 | 2016 0 | 2017 0 | 2018 0 | 2019 0 | 2020 0 | 2021 0 | 2022 2 | 2023 0 | 2024 0 | 2025 0
+2026-11-30 09:10:31 -0500 | 04_analisis | FIGURA 2 | emisoras con al menos un trimestre de pérdida operativa por año | 2012 5 de 20 | 2013 3 de 20 | 2014 3 de 20 | 2015 4 de 20 | 2016 3 de 20 | 2017 2 de 20 | 2018 5 de 20 | 2019 9 de 20 | 2020 14 de 20 | 2021 3 de 20 | 2022 4 de 18 | 2023 7 de 18 | 2024 6 de 18 | 2025 6 de 18
+2026-11-30 09:10:31 -0500 | 04_analisis | SALIDA | salidas/figura_3_gao_pbi.png | SHA-256 eba564615c151a51bc08cae7bb41e6ae81462b2449fe619b61e0084a9aeefa99
+2026-11-30 09:10:31 -0500 | 04_analisis | FIGURA 3 | variación promedio del PBI manufacturero por año (%) | 2012 -0.58 | 2013 3.60 | 2014 -1.48 | 2015 -2.50 | 2016 -1.60 | 2017 -0.88 | 2018 3.33 | 2019 1.10 | 2020 -16.92 | 2021 32.70 | 2022 2.39 | 2023 -7.93 | 2024 3.28 | 2025 2.05
+2026-11-30 09:10:31 -0500 | 04_analisis | SPEARMAN | tangibilidad y gao | rho = 0.124 | p-valor = 0.0001 | N = 945
+2026-11-30 09:10:31 -0500 | 04_analisis | SPEARMAN | endeudamiento_fin y gaf | rho = 0.561 | p-valor = 0.0000 | N = 928
+2026-11-30 09:10:31 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:31 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:31 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 09:10:31 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:31 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 09:10:31 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 09:10:32 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 09:10:32 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 09:10:32 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 09:10:32 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 09:10:32 -0500 | 04_analisis | SALIDA | salidas/tabla_3_estadisticos_modelo.csv | 6 filas | SHA-256 606a64eead982303c65cd7e7cc714d19999eef56abd4eeaa01ad27bcec76cd39
+2026-11-30 09:10:32 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:32 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:32 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 09:10:32 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:32 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 09:10:32 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 09:10:32 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 09:10:32 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 09:10:32 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 09:10:32 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 09:10:32 -0500 | 04_analisis | PRUEBA | F de efectos fijos | F = 62.685 | gl (19, 1020) | p-valor = 0.0000 | Se requiere efecto fijo de emisora
+2026-11-30 09:10:32 -0500 | 04_analisis | PRUEBA | Hausman | χ² = 4.100 | gl 8 | p-valor = 0.8480 | No distingue entre efecto fijo y aleatorio (referencial)
+2026-11-30 09:10:32 -0500 | 04_analisis | PRUEBA | Mundlak (robusta) | χ² = 35.105 | gl 4 | p-valor = 0.0000 | Corresponde el efecto fijo
+2026-11-30 09:10:32 -0500 | 04_analisis | PRUEBA | Wooldridge | F = 0.010 | gl (1, 19) | p-valor = 0.9216 | Sin evidencia de autocorrelación
+2026-11-30 09:10:33 -0500 | 04_analisis | PRUEBA | Wald modificada | χ² = 5156.786 | gl 20 | p-valor = 0.0000 | Hay heterocedasticidad: errores agrupados por emisora
+2026-11-30 09:10:33 -0500 | 04_analisis | SALIDA | salidas/tabla_4_pruebas_especificacion.csv | 5 filas | SHA-256 148747136ece9f0b30a61ee107d90fc14555ca24fca8cc8574410ab48b7b9bfb
+2026-11-30 09:10:33 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:33 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:33 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 09:10:33 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:33 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 09:10:33 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 09:10:33 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 09:10:33 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 09:10:33 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 09:10:33 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 09:10:33 -0500 | 04_analisis | SALIDA | salidas/tabla_5_regresion_roa.csv | 17 filas | SHA-256 160c9c8cd63fe0212891411d0f2887e499b7ae0e5c2fb7ca87c13e1051c5b673
+2026-11-30 09:10:33 -0500 | 04_analisis | REGRESION | (1) Principal | tangibilidad_l1 | β = 0.0040 | EE = 0.0103 | p-valor = 0.6990 | IC 95 % [-0.0162, 0.0241]
+2026-11-30 09:10:33 -0500 | 04_analisis | ROBUSTEZ | tangibilidad_l1 | (2) Efectos de periodo | β = 0.0006 | p-valor = 0.9531 | robusto
+2026-11-30 09:10:33 -0500 | 04_analisis | ROBUSTEZ | tangibilidad_l1 | (3) Sin subsidiarias | β = -0.0271 | p-valor = 0.0037 | sensible: se reporta y se discute
+2026-11-30 09:10:33 -0500 | 04_analisis | REGRESION | (1) Principal | endeudamiento_fin_l1 | β = -0.0264 | EE = 0.0117 | p-valor = 0.0236 | IC 95 % [-0.0493, -0.0036]
+2026-11-30 09:10:33 -0500 | 04_analisis | ROBUSTEZ | endeudamiento_fin_l1 | (2) Efectos de periodo | β = -0.0269 | p-valor = 0.0287 | robusto
+2026-11-30 09:10:33 -0500 | 04_analisis | ROBUSTEZ | endeudamiento_fin_l1 | (3) Sin subsidiarias | β = -0.0300 | p-valor = 0.0134 | robusto
+2026-11-30 09:10:34 -0500 | 04_analisis | SALIDA | salidas/figura_4_histograma_roa.png | SHA-256 43f65c30a2d3c7bea078e4bb1004fdd494ee13b0138223822989d7593a83ca2f
+2026-11-30 09:10:34 -0500 | 04_analisis | FIGURA 4 | ROA trimestral | N 1088 | mediana 1.19 % | trimestres con pérdida (ROA < 0): 149 (13.7 %)
+2026-11-30 09:10:34 -0500 | 04_analisis | FIGURA 4 | trimestres con pérdida por año | 2012 10 | 2013 12 | 2014 11 | 2015 9 | 2016 11 | 2017 7 | 2018 8 | 2019 13 | 2020 20 | 2021 10 | 2022 6 | 2023 11 | 2024 10 | 2025 11
+2026-11-30 09:10:34 -0500 | 04_analisis | FIGURA 4 | trimestres con ROA entre 5 % y 10 %: 85 | CERVECERIA SAN JUAN S.A. 45 | UNION DE CERVECERIAS PERUANAS BACKUS Y JOHNSTON S.A.A. 38 | EMPRESA SIDERURGICA DEL PERU S.A.A. - SIDERPERU 2
+2026-11-30 09:10:34 -0500 | 04_analisis | FIGURA 5 | roa_anual por año | mediana (p25 – p75) | 2012 5.79 (2.78 – 10.01) | 2013 4.89 (1.31 – 9.71) | 2014 3.89 (2.19 – 7.03) | 2015 3.32 (2.35 – 6.68) | 2016 3.69 (2.47 – 7.00) | 2017 5.28 (3.07 – 7.01) | 2018 4.99 (2.57 – 6.54) | 2019 3.98 (1.28 – 5.20) | 2020 1.82 (0.80 – 5.19) | 2021 5.67 (2.77 – 8.28) | 2022 4.71 (3.80 – 8.35) | 2023 4.52 (0.97 – 6.16) | 2024 3.83 (1.99 – 6.72) | 2025 5.15 (3.47 – 8.28)
+2026-11-30 09:10:34 -0500 | 04_analisis | FIGURA 5 | tendencia del ROA anual mediano: decreciente (pendiente -0.013 puntos porcentuales por año)
+2026-11-30 09:10:34 -0500 | 04_analisis | FIGURA 5 | tangibilidad por año | mediana (p25 – p75) | 2012 54.51 (44.32 – 62.03) | 2013 53.25 (43.36 – 63.46) | 2014 51.10 (44.05 – 57.82) | 2015 52.74 (41.35 – 57.37) | 2016 52.71 (43.12 – 61.51) | 2017 49.33 (35.55 – 63.20) | 2018 45.57 (32.56 – 61.56) | 2019 44.78 (28.37 – 61.66) | 2020 44.35 (26.32 – 60.56) | 2021 42.22 (21.93 – 59.35) | 2022 39.14 (17.97 – 58.02) | 2023 40.00 (19.57 – 59.63) | 2024 40.19 (16.62 – 60.94) | 2025 32.22 (15.75 – 58.22)
+2026-11-30 09:10:34 -0500 | 04_analisis | FIGURA 5 | endeudamiento_fin por año | mediana (p25 – p75) | 2012 15.33 (10.30 – 27.48) | 2013 16.28 (11.64 – 29.77) | 2014 20.43 (11.70 – 31.89) | 2015 22.81 (12.24 – 28.61) | 2016 22.04 (10.89 – 27.66) | 2017 15.43 (4.31 – 29.97) | 2018 16.98 (3.59 – 27.82) | 2019 16.60 (3.30 – 29.83) | 2020 13.43 (3.83 – 27.86) | 2021 16.93 (4.37 – 31.34) | 2022 12.73 (4.44 – 30.32) | 2023 17.30 (3.54 – 30.70) | 2024 13.25 (0.10 – 33.94) | 2025 10.26 (0.20 – 31.30)
+2026-11-30 09:10:35 -0500 | 04_analisis | SALIDA | salidas/figura_5_paneles_por_anio.png | SHA-256 cc18a200b82e1a3ed1c9604dfd5209cfa8d7cc1d06e3059fb93762f940ae6871
+2026-11-30 09:10:35 -0500 | 04_analisis | FIGURA 5 | emisora-años con los 4 trimestres: 272
+2026-11-30 09:10:35 -0500 | 04_analisis | SALIDA | salidas/figura_6_ventas_pbi.png | SHA-256 329b826e0873887c7c4fd6f03a2e3e3ef7bdb046ac5e9d330d0576209a6c26d0
+2026-11-30 09:10:35 -0500 | 04_analisis | FIGURA 6 | mediana del crecimiento real de las ventas por año (%) | 2012 1.30 | 2013 2.13 | 2014 1.33 | 2015 0.90 | 2016 -1.56 | 2017 2.91 | 2018 2.96 | 2019 -1.82 | 2020 -6.71 | 2021 29.70 | 2022 1.28 | 2023 -12.58 | 2024 -2.24 | 2025 2.64
+2026-11-30 09:10:35 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:35 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:35 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 09:10:35 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:35 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 09:10:35 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 09:10:35 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 09:10:35 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 09:10:35 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 09:10:35 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 09:10:36 -0500 | 04_analisis | FIGURA 7 | tangibilidad_l1 | pendiente 0.003975 | β de la columna (1) 0.003975 | diferencia 0.0e+00
+2026-11-30 09:10:36 -0500 | 04_analisis | FIGURA 7 | endeudamiento_fin_l1 | pendiente -0.026443 | β de la columna (1) -0.026443 | diferencia 2.8e-17
+2026-11-30 09:10:36 -0500 | 04_analisis | FIGURA 7 | crec_ventas | pendiente 0.011195 | β de la columna (1) 0.011195 | diferencia 3.5e-18
+2026-11-30 09:10:36 -0500 | 04_analisis | FIGURA 7 | ln_activos_l1 | pendiente -1.692553 | β de la columna (1) -1.692553 | diferencia 1.3e-15
+2026-11-30 09:10:36 -0500 | 04_analisis | FIGURA 7 | pbi_manuf_var | pendiente -0.005338 | β de la columna (1) -0.005338 | diferencia 2.6e-18
+2026-11-30 09:10:36 -0500 | 04_analisis | SALIDA | salidas/figura_7_regresion_parcial.png | SHA-256 440b9a8c78433fbd2aeb384c0ccb195b8a52a0cd2ed41a425f321c225aba7cdf
+2026-11-30 09:10:36 -0500 | 04_analisis | NIIF 16 | mediana del endeudamiento financiero (%) | 2012-2018: 19.73 | 2019-2025: 15.98
+2026-11-30 09:10:36 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:36 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:37 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 09:10:37 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:37 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 09:10:37 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 09:10:37 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 09:10:37 -0500 | 04_analisis | SALIDA | salidas/tabla_A1_raiz_unitaria.csv | 7 filas | SHA-256 48d0865eabe53084489a83df4517c469c241ae9d2754badd176e825dd0538243
+2026-11-30 09:10:37 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 09:10:37 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 09:10:37 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 09:10:37 -0500 | 04_analisis | RAIZ UNITARIA | roa | Fisher-ADF χ²(40) = 304.12 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:37 -0500 | 04_analisis | RAIZ UNITARIA | tangibilidad | Fisher-ADF χ²(40) = 112.23 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:37 -0500 | 04_analisis | RAIZ UNITARIA | endeudamiento_fin | Fisher-ADF χ²(40) = 79.98 | p-valor = 0.0002 | series omitidas por ser constantes: 0
+2026-11-30 09:10:37 -0500 | 04_analisis | RAIZ UNITARIA | crec_ventas | Fisher-ADF χ²(40) = 339.51 | p-valor = 0.0000 | series omitidas por ser constantes: 0
+2026-11-30 09:10:37 -0500 | 04_analisis | RAIZ UNITARIA | ln_activos | Fisher-ADF χ²(40) = 42.61 | p-valor = 0.3595 | series omitidas por ser constantes: 0
+2026-11-30 09:10:37 -0500 | 04_analisis | RAIZ UNITARIA | pbi_manuf_var | ADF τ = -4.891 | p-valor = 0.0000 | 56 trimestres
+2026-11-30 09:10:38 -0500 | 04_analisis | RAIZ UNITARIA | primera diferencia de ln_activos | estadístico = 651.59 | p-valor = 0.0000 | estacionaria
+2026-11-30 09:10:38 -0500 | 04_analisis | RAIZ UNITARIA | variables explicativas que entran en primeras diferencias: ['ln_activos']
+2026-11-30 09:10:38 -0500 | 04_analisis | Primera diferencia aplicada a ln_activos_l1
+2026-11-30 09:10:38 -0500 | 04_analisis | SALIDA | salidas/tabla_A2_vif.csv | 5 filas | SHA-256 fee7df3064169d3bb211995df334c97388f41daa27c797c8eb1b0fcd69e3f800
+2026-11-30 09:10:38 -0500 | 04_analisis | VIF | tangibilidad_l1 1.01 | endeudamiento_fin_l1 1.01 | crec_ventas 1.74 | ln_activos_l1 1.04 | pbi_manuf_var 1.72 | mayores que 10: ninguno
+2026-11-30 09:10:38 -0500 | 04_analisis | Muestra de la regresión | 1048 filas | 20 emisoras
+2026-11-30 09:10:38 -0500 | 04_analisis | FIN correcto | salida: todas | en salidas/ hay 7 tablas y 7 figuras
+2026-11-30 09:10:38 -0500 | 04_analisis | ======================================================================
